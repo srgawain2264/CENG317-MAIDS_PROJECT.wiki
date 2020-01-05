@@ -563,12 +563,18 @@ The most important aspects of the project are as follows:
 
 ## **Name: Claudio F. Meis**
 ## **Date: November 11, 2019**
- 
-MAIDS APPENDIX 1: RASPBERRY PI 4 MODEL B GPIO PINOUT REFERENCE
+
+***
+
+
+***
+
+APPENDIX 1: RASPBERRY PI 4 MODEL B GPIO PINOUT REFERENCE
 
 ![](https://github.com/srgawain2264/CENG317-MAIDS_PROJECT/blob/master/SCHEMATICS%20AND%20PCB%20BOARD/raspberry4-GPIO.png)
  
-MAIDS APPENDIX 2: SOFTWARE INSTALLATION GUIDE
+# **APPENDIX 2: SOFTWARE INSTALLATION GUIDE**
+
 Setup Raspberry Pi 4 with Raspbian OS 
 Download Raspbian for Raspberry Pi 4:	http://www.raspberrypi.org/downloads/
 
@@ -577,8 +583,12 @@ Install compiler	$ sudo apt-get install build-essential
 Install required packages	$ sudo apt-get install cmake git libgtk2.0-dev pkg-config libavcodec-dev libavformat-dev libswscale-dev
 Install optional packages	$ sudo apt-get install python-dev python-numpy libtbb2 libtbb-dev libjpeg-dev libpng-dev libtiff-dev libjasper-dev libdc1394-22-dev
 LAMP Installation
-	
-APPENDIX 3: DESIGN PROTOTYPE CIRCUIT 
+
+
+***
+
+# **APPENDIX 3: DESIGN PROTOTYPE CIRCUIT **
+
 Using GPIO.BOARD Pins (Input and Output sources) (GPIO.BOARD)
 PIR Sensor/Raspberry Pi 4 Connections
 PIR Sensor	Raspberry Pi 4
@@ -623,7 +633,9 @@ Expected outcome:
 The system should set off a visual and audible alarm whenever motion or sound is detected and engage the mailing system to send a time-stamped picture of the intruder to the home/business owner.
 
  
-APPENDIX 4: MAIDS COMPARISON OF PRODUCTS IN MARKET
+***
+
+# **APPENDIX 4: MAIDS COMPARISON OF PRODUCTS IN MARKET**
 
 The top five home/business security system in Canada similar to MEIS-Alert are:
 Provider	Monitoring Price	Installation Type	Smart Home Integrations	Pros	Cons
@@ -648,8 +660,10 @@ Ring Alarm	$5–$15/mo.	DIY	Yes	•	Affordable equipment
 •	Camera and phone access on all plans	•	No Google Assistant support
 5] – [7] Multiple references.
 
- 
-APPENDIX 5: PROJECT REFERENCES
+
+***
+
+# **APPENDIX 5: PROJECT REFERENCES**
  [1] King, Romana. 2011. The secret to stopping break-ins. MoneySence Magazine. Retrieved from https://www.moneysense.ca/spend/real-estate/the-secret-to-stopping-break-ins/, September 2019.
 
 [2]Woodall, Mindy. 2019. Canadian Crime Rates Burglary & Home Invasion: A Real Threat. SecureHouse.ca. Retrieved from http://www.securehouse.ca/canadian-crime-rates-burglary-home-invasion-toronto.html, September 2019.
