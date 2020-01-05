@@ -65,6 +65,7 @@ Strategic Placement of Components	18
 Enclosure Protection	18
 User Information	18
 Web-based Intrusion Database Log	18
+
 PROJECT HIGHLIGHTS:	18
 1.	Setup GitHub Account: Display project work on GitHub.	18
 2.	Proposal/Schedule:	18
