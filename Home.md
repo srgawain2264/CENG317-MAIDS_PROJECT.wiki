@@ -243,16 +243,7 @@ The sound sensor was chosen because of the following characteristics:
 
 # **PROJECT CIRCUIT GPIO.BOARD PIN CONNECTIONS:**
 
-### **Raspberry Pi 4 Model B and Sensors Connections**
-### **Sensor	        Sensor Pin	RP4 Pin	     Sensor Pin	     RP4 Pin	  Sensor Pin	RP4 Pin**
-Motion Sensor	VCC	        5V	     MIDDLE PIN 	PIN 29	  GND	        GND
-LED 	        GREEN	        PIN 9	     RED	        PIN 11	  GND	        GND
-Buzzer	        -VE PIN 	GND	     +VE PIN 	        PIN 33		
-Sound Sensor	VCC	        5V	     GND	        GND	  D0	        PIN 31
-Push Button	VCC	        5V	SIGNAL PIN 	PIN 7
-
-## **Expected outcome:**
-The system should set off a visual and audible alarm whenever motion or sound is detected and engage the mailing system to send a time-stamped picture of the intruder to the home/business owner, as well as, an Android push notification, SMS message and phone call, while recording intrusion in mysql-php-based database.
+![](https://github.com/srgawain2264/CENG317-MAIDS_PROJECT/blob/master/images/maids_pinconnections.png)
 
 # **PROJECT BREADBOARD**
 
