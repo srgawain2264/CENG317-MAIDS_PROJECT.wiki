@@ -246,7 +246,7 @@ PROJECT BREADBOARD:
 
 PROJECT SCHEMATICS:
 
-![](https://github.com/srgawain2264/CENG317-MAIDS_PROJECT/blob/master/images/maids_schematics.png)
+![](https://github.com/srgawain2264/CENG317-MAIDS_PROJECT/blob/master/images/maids_schematics2.png)
  
 PROJECT PCB BOARD:
 
