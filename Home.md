@@ -66,10 +66,10 @@ PROJECT KEY ACTIVITIES:
 16.	Individual presentations and the final report due.
 
 PROJECT BLOCK DIAGRAM:
- 
+![](https://github.com/srgawain2264/CENG317-MAIDS_PROJECT/blob/master/images/maids_blockdiagram2.png)
 
 PROJECT SCHEDULE: GANTT CHART
-
+![](https://github.com/srgawain2264/CENG317-MAIDS_PROJECT/blob/master/images/maids_ganttchart.png)
  
 PROJECT MATERIALS LIST:
 
