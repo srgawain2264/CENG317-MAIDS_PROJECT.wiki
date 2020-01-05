@@ -4,70 +4,8 @@ ABSTRACT
 
 Break-ins occur every 90 seconds in Canada. [1] According to the Canadian Centre for Justice Statistics, during a typical home/business invasion robbery, a weapon is present 62% of the time and victims sustain injuries in 50% of the cases. [2] According to research studies, homes and businesses with a monitored security system are 2.2 and 4.5 times less likely to be burglarized, respectively. The Meis Alarm Intrusion Detection System (MAIDS) project is built around the low cost, credit-card sized computer, the Raspberry Pi 4 platform; a Broadcom BCM2711 SoC with a 1.5 GHz 64-bit quad-core ARM Cortex-A72 processor, with 1MB shared L2 cache. MAIDS also incorporates a PIR-based (Passive Infrared) motion detector used to sense movement of people/animals by detecting changes in infrared radiation impinging upon it, which varies on the temperature/surface characteristics of the objects in front of the sensor, and converts incoming infrared radiation into an output voltage triggering a detection. Moreover, many security events are initiated by sound (i.e. gunshots, aggressive behavior, breaking glass, etc.), thus, a sound sensor was also included employing a microphone capable of determining noise levels between 3 kHz and 6 kHz frequencies and providing input to buffer, peak detector and an amplifier to process output voltage signal to the Raspberry Pi 4 which executes required processing. MAIDS can deliver home/business multi-channel intrusion alerts (email with picture, Android push notifications, phone call and SMS messaging) after detecting an authenticated intrusion. Moreover, it is an affordable and reliable, simple-interface system that is small and easily deployed in any space that provides a rapid-response and reliable multiple-channel intrusion alerts in real-time. Maids keeps your family and business safe!
  
-TABLE OF CONTENTS
+![](https://github.com/srgawain2264/CENG317-MAIDS_PROJECT/blob/master/images/maids_tableofcontents1.png)
 
-PROJECT SUMMARY	5
-PROJECT BACKGROUND	5
-PROJECT OBJECTIVES:	6
-PROJECT DETAILS:	6
-PROJECT KEY ACTIVITIES:	6
-PROJECT BLOCK DIAGRAM:	7
-PROJECT SCHEDULE: GANTT CHART	7
-PROJECT MATERIALS LIST:	8
-PROJECT BUDGET:	10
-PROJECT CIRCUIT GPIO.BOARD PIN CONNECTIONS:	11
-Motion Sensor	11
-LED	11
-Buzzer	11
-Sound Sensor	11
-Push Button	12
-PROJECT BREADBOARD:	12
-PROJECT SCHEMATICS:	13
-PROJECT PCB BOARD:	13
-PROJECT SOFTWARE TECHNIQUES AND TOOLS:	14
-Debugging Tools	14
-Software testing Method	14
-Software Development Technique	14
-Vision:	14
-Development Roadmap:	15
-Project Timeline:	15
-Deliverables:	15
-Revision and Focus:	15
-PROJECT OUTPUTS ON GitHub:	15
-GitHub Link:	16
-Project Proposal:	16
-Schedule: Gantt chart	16
-Fritzing Circuit:	16
-Breadboard Circuit:	16
-Project Schematics:	16
-PCB Board Design:	16
-Protective Case Design:	16
-Bracket Design:	16
-Webcam Holder Design:	16
-Python Code:	16
-Text Intrusion Database:	16
-Web Page Database View:	17
-Software List:	17
-Research References:	17
-MAIDS Read-Me:	17
-MAIDS Testing Video:	17
-PHP/MySQL Based MAIDS Intrusion Log Database	17
-PROJECT OUTCOMES:	17
-Surveillance Capabilities	17
-Multi-channel Alerts	17
-Sound Sensing Unit	17
-Motion Sensing Unit	17
-Signal Processing Circuitry	17
-Intrusion Alarm System	17
-Visual Capabilities	18
-EMI Resistance	18
-Reliability of the device	18
-Control Unit	18
-Secure Mode (All-Safe Mode):	18
-Strategic Placement of Components	18
-Enclosure Protection	18
-User Information	18
-Web-based Intrusion Database Log	18
 
 PROJECT HIGHLIGHTS:	18
 1.	Setup GitHub Account: Display project work on GitHub.	18
