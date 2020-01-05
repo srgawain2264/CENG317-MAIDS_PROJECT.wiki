@@ -200,7 +200,7 @@ MAIDS (Meis Intrusion Detection System) real-world project satisfies the followi
 
 # **CPU BOARD/SENSORS SELECTION CRITERIA AND FUNCTIONS**
 
-## **CPU BOARD **
+## **CPU BOARD**
 The Raspberry Pi is an affordable ($65 CAD) ARM based credit card sized (3.4 x 2.2 x 0.4 inches weighing 46 grams (1.62 ounces)) SBC (Single Board Computer) created by Raspberry Pi Foundation. Raspberry Pi runs Debian based GNU/Linux operating system Raspbian and ports of many other OSes exist for this SBC.
 The Raspberry Pi 4 Model B 2019 was chosen because of the following characteristics:
 
@@ -251,89 +251,83 @@ Buzzer	        -VE PIN 	GND	     +VE PIN 	        PIN 33
 Sound Sensor	VCC	        5V	     GND	        GND	  D0	        PIN 31
 Push Button	VCC	        5V	SIGNAL PIN 	PIN 7
 
-Expected outcome:
+## **Expected outcome:**
 The system should set off a visual and audible alarm whenever motion or sound is detected and engage the mailing system to send a time-stamped picture of the intruder to the home/business owner, as well as, an Android push notification, SMS message and phone call, while recording intrusion in mysql-php-based database.
 
-PROJECT BREADBOARD:
+# **PROJECT BREADBOARD**
 
 ![](https://github.com/srgawain2264/CENG317-MAIDS_PROJECT/blob/master/images/maids_breadboard.png)
 
-PROJECT SCHEMATICS:
+# **PROJECT SCHEMATICS**
 
 ![](https://github.com/srgawain2264/CENG317-MAIDS_PROJECT/blob/master/images/maids_schematics2.png)
  
-PROJECT PCB BOARD:
+# **PROJECT PCB BOARD**
 
 ![](https://github.com/srgawain2264/CENG317-MAIDS_PROJECT/blob/master/images/maids_pcbboard2.png)
  
-PROJECT SOFTWARE TECHNIQUES AND TOOLS:
+# **PROJECT SOFTWARE TECHNIQUES AND TOOLS**
 
-Debugging Tools
-Thonny as debugger
-Mac OS X, Linux, Windows
-•	Used for programming python code.
-•	Chosen because of program runtime visualization.
-•	Provided stepping both in statements and expressions
-•	no-hassle variables view, separate mode for explaining references etc.
-!PyCharm IDE
-Mac OS X, Linux, Windows	
-•	Integrated debugger.
-•	Unit testing.
-•	Conditional and Exception breakpoint types are available for more precise control. 
-•	Debug console allows executing any Python statements in the context of the process being debugged while stopped at a breakpoint.
-•	Code formatting
+## **Debugging Tools**
 
-Software testing Method
-Unit Testing	
-Focused on smallest unit of software design.
-Tested individual units from group of inter related units.
-Used sample input and observed corresponding outputs.
+### **Thonny as debugger**
+* Mac OS X, Linux, Windows
+* Used for programming python code.
+* Chosen because of program runtime visualization.
+* Provided stepping both in statements and expressions
+* no-hassle variables view, separate mode for explaining references etc.
 
-Software Development Technique
-Agile	Agile was chosen for the following reasons:
-•	Continual software develop.
-•	Easily incorporated changing requirements.
-•	Concentrated on delivering working software frequently in shortest possible time.
-•	Very close relationship between development accomplishments and business advantage creation.
-•	Working software is the primary measurement of progress.
-•	Agile processes promote development that is sustainable.
-•	Focuses constant attention to technical excellence and good design.
-•	Simplicity essential to maximize work.
-•	Self-organization creates best designs.
-•	Allowed for constant  tuning and adjustments.
+### **PyCharm IDE**
+* Mac OS X, Linux, Windows	
+* Integrated debugger.
+* Unit testing.
+* Conditional and Exception breakpoint types are available for more precise control. 
+* Debug console allows executing any Python statements in the context of the process being debugged while stopped at a breakpoint.
+* Code formatting
 
-Vision:
-For: Homeowners and business owners 
-Who: People wanting to protect their families and businesses.
-The: MAIDS –Intrusion Detection System Alarm
-That: Affordable IDS with multi-channel alerts
-Unlike: main competitors such as: Vivint, ADT, Brinks.
-Our Product: affordable, small, easily deployed with simple interface providing rapid multi-channel response with database intrusion log and no contract IDS.
+## **Software testing Method**
 
-Development Road map:
-Date:
-Name:
-Goal:
-Objectives
-Features:
-Outcomes:
-	Project Timeline:
-•	Project Start Date: 		September 6, 2019
-•	Project End Date: 		November 11, 2019
-•	Actual End Date: 		November 11, 2019
+### **Unit Testin**g	
+* Focused on smallest unit of software design.
+* Tested individual units from group of inter related units.
+* Used sample input and observed corresponding outputs.
 
-Deliverable:
-•	Project proposal and Project schedule, Gantt chart.
-•	Design MAIDS circuit and select parts.
-•	Order components ordered.
-•	Build and test Breadboard circuit.
-•	Design of PCB board.
-•	Solder PCB board parts.
-•	Test PCB board.
-•	Setup data communication (IoT).
-•	Design enclosure. 
-•	Assemble all components together
-•	Present project, demo project and hand in final report.
+## **Software Development Technique**
+
+### **Agile	**
+Agile was chosen for the following reasons:
+* Continual software develop.
+* Easily incorporated changing requirements.
+* Concentrated on delivering working software frequently in shortest possible time.
+* Very close relationship between development accomplishments and business advantage creation.
+* Working software is the primary measurement of progress.
+* Agile processes promote development that is sustainable.
+* Focuses constant attention to technical excellence and good design.
+* Simplicity essential to maximize work.
+* Self-organization creates best designs.
+* Allowed for constant  tuning and adjustments.
+
+## **Vision**
+* For: Homeowners and business owners 
+* Who: People wanting to protect their families and businesses.
+* What: MAIDS –Intrusion Detection System Alarm
+* With: Affordable IDS with multi-channel alerts
+* Unlike: main competitors such as: Vivint, ADT, Brinks.
+* Our Product: affordable, small, easily deployed with simple interface providing rapid multi-channel response with database intrusion log and no contract IDS.
+
+## **Deliverables**
+* Project proposal and Project schedule, Gantt chart.
+* Design MAIDS circuit and select parts.
+* Order components ordered.
+* Build and test Breadboard circuit.
+* Design of PCB board.
+* Solder PCB board parts.
+* Test PCB board.
+* Setup data communication (IoT).
+* Design enclosure. 
+* Assemble all components together
+* Present project, demo project and hand in final report.
+
 	Revision and Focus:
 
 PROJECT OUTPUTS ON GitHub:
