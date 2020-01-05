@@ -85,21 +85,21 @@ In collaboration, MAIDS hardware and software work as follows:
 * If motion or sound is detected by the motion (PIR) or sound sensors on the MAIDS PCB board, they will generate an input signal.
 * The motion/sound input signal will travel by wires to the GPIO pins, setup with the BOARD numbering system, of the Raspberry Pi 4 Model B designated as inputs.
 * The software will process the input signal on the particular input GPIO pin and provides the following response outputs:
-*     a.	Audible messages are played stating that either motion or sound has been detected, that the intrusion is unlawful and that authorities are being notified.
-*     b.	The green LED is then turned off and the red LED light turned ON, after which, the active buzzer is activated; both components will flash/buzz intermittently ON/OFF five times.
-*     c.	Then, the following message is displayed: “Sending push notification to Android phone...” after which via the Internet the Pushover server is reached and made to originate a push notification to the user’s Android phone.
-*     d.	Then, another message is displayed “Sending SMS notification to Android phone...”; again via the Internet, a Twilio (cloud communications platform as a service company) SMS server is reached and a SMS message is generated and sent to the user’s Android phone along with a confirmation message that is displayed on the screen (i.e. “Message sent ID: SM79c3534ddeb648ee898b7d4a0e76872f”)
-*     e.	The software then displays the message “Sending Intrusion Alert to email...” and initiates the following sequence of events:
-*       i.	Logs into the user’s email server with the user’s username and password
-*       ii.	Runs a program named ‘fswebcam’ to take a picture of the intruder and adds intrusion information (time, place, address and alert message) onto the picture
-*       iii.	Then, generates the email with picture which is then sent, along with an intrusion alert message, to the user’s email.
-*     f.	 Immediately after the email is sent, the message “Appending Intrusion Alert to Database...” is displayed and the following takes place:
-*     i.	A record of the intrusion stating intrusion id, time, place, person to contact, contact’s phone number and email is generated and saved onto the following databases:
-*        1.	Text-based database
-*        2.	MySQL database (entries accessible by browser)
-*           a.	Once the entry is placed in the database, the program displays the following message: “Record inserted successfully into MAIDS-DB; MySQL connection – CLOSED”
-*      g.	At this point, the message “Calling Android phone...” is displayed and a phone called is placed to the user via Twilio server; a confirmation of the call made is displayed on the screen (i.e. “Phone call ID: CA3c525429de7a5145939b559285c96095”
-*      h.	Finally, a siren audible is blasted through the connected speakers to frighten the intruder.
+* Audible messages are played stating that either motion or sound has been detected, that the intrusion is unlawful and that authorities are being notified.
+* The green LED is then turned off and the red LED light turned ON, after which, the active buzzer is activated; both components will flash/buzz intermittently ON/OFF five times.
+* Then, the following message is displayed: “Sending push notification to Android phone...” after which via the Internet the Pushover server is reached and made to originate a push notification to the user’s Android phone.
+* Then, another message is displayed “Sending SMS notification to Android phone...”; again via the Internet, a Twilio (cloud communications platform as a service company) SMS server is reached and a SMS message is generated and sent to the user’s Android phone along with a confirmation message that is displayed on the screen (i.e. “Message sent ID: SM79c3534ddeb648ee898b7d4a0e76872f”)
+* The software then displays the message “Sending Intrusion Alert to email...” and initiates the following sequence of events:
+* i.	Logs into the user’s email server with the user’s username and password
+* ii.	Runs a program named ‘fswebcam’ to take a picture of the intruder and adds intrusion information (time, place, address and alert message) onto the picture
+* iii.	Then, generates the email with picture which is then sent, along with an intrusion alert message, to the user’s email.
+* Immediately after the email is sent, the message “Appending Intrusion Alert to Database...” is displayed and the following takes place:
+* A record of the intrusion stating intrusion id, time, place, person to contact, contact’s phone number and email is generated and saved onto the following databases:
+* 1.	Text-based database
+* 2.	MySQL database (entries accessible by browser)
+* a.	Once the entry is placed in the database, the program displays the following message: “Record inserted successfully into MAIDS-DB; MySQL connection – CLOSED”
+* At this point, the message “Calling Android phone...” is displayed and a phone called is placed to the user via Twilio server; a confirmation of the call made is displayed on the screen (i.e. “Phone call ID: CA3c525429de7a5145939b559285c96095”
+* Finally, a siren audible is blasted through the connected speakers to frighten the intruder.
 
 # **PROJECT SCHEDULE: GANTT CHART**
 
