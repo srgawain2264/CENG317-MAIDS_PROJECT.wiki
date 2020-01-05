@@ -10,7 +10,7 @@ Break-ins occur every 90 seconds in Canada. [1] According to the Canadian Centre
 
 ![](https://github.com/srgawain2264/CENG317-MAIDS_PROJECT/blob/master/images/maids_projectheading.png)
 
-**# PROJECT SUMMARY**
+# **PROJECT SUMMARY**
 
 The aim of the project was to build an affordable, reliable and simple self-monitoring home/business intruder detection system based on the Raspberry Pi 4 platform, motion (Passive Infrared Sensor) and sound sensors, and connected to the internet (IoT) to deliver home/business intrusion alerts via email (with intrusion picture), Android push notifications, phone call and SMS messaging after detecting an authenticated intrusion. The system was completed in the period between September 6, 2019 and October 30, 2019, delivering a human intrusion detection system using sound or infrared detection sensors with intrusion alerts delivered in real-time. 
 
