@@ -198,12 +198,15 @@ Expected outcome:
 The system should set off a visual and audible alarm whenever motion or sound is detected and engage the mailing system to send a time-stamped picture of the intruder to the home/business owner, as well as, an Android push notification, SMS message and phone call, while recording intrusion in mysql-php-based database.
 
 PROJECT BREADBOARD:
- 
+
+![](https://github.com/srgawain2264/CENG317-MAIDS_PROJECT/blob/master/images/maids_breadboard.png)
 
 PROJECT SCHEMATICS:
 
+![](https://github.com/srgawain2264/CENG317-MAIDS_PROJECT/blob/master/images/maids_schematics.png)
  
 PROJECT PCB BOARD:
+
 
  
 PROJECT SOFTWARE TECHNIQUES AND TOOLS:
