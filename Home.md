@@ -1,4 +1,4 @@
-![](https://github.com/srgawain2264/CENG317-MAIDS_PROJECT/blob/master/images/maids_titlepage.png)
+![](https://github.com/srgawain2264/CENG317-MAIDS_PROJECT/blob/master/images/maids_projectheading.png)
  
 # **ABSTRACT**
 
