@@ -184,6 +184,49 @@ PROJECT BUDGET:
 ![](https://github.com/srgawain2264/CENG317-MAIDS_PROJECT/blob/master/images/maids_budget1.png)
 ![](https://github.com/srgawain2264/CENG317-MAIDS_PROJECT/blob/master/images/maids_budget2.png)
 
+CPU BOARD/SENSORS SELECTION CRITERIA AND FUNCTIONS
+
+CPU BOARD 
+The Raspberry Pi is an affordable ($65 CAD) ARM based credit card sized (3.4 x 2.2 x 0.4 inches weighing 46 grams (1.62 ounces)) SBC (Single Board Computer) created by Raspberry Pi Foundation. Raspberry Pi runs Debian based GNU/Linux operating system Raspbian and ports of many other OSes exist for this SBC.
+The Raspberry Pi 4 Model B 2019 was chosen because of the following characteristics:
+
+	Low cost, low power consumption, fast &  powerful (Broadcom BCM2711B0 1.5GHz quad-core 64-bit ARM Cortex-A72 CPU) 
+	Small form factor and weight to fit any space and transport.
+	Two USB 3.0 and two USB 2.0 ports for additional component expandability
+	 PoE capable for remote ON/OFF control 
+	Ports:  Camera Serial Interface (CSI), Display Serial Interface (DSI) 
+	40-pin GPIO header providing two rows of I/O pins which directly access the board for connecting external devices (switches, sensors, LEDs, etc.)
+	Wireless networking: Dual-band 802.11ac Wi-Fi to connect anywhere
+	 Ethernet capable: communication with Twilio for Phone and SMS alerts
+	 Bluetooth capable: integration of speakers for instruction/warning audible
+
+PIR SENSOR
+
+PIR devices is used to detect a person moving in/out of the detection zone with high reliability. Positive/negative thermal radiation change in contrast to a background, focused by the Fresnel lens, triggers the sensor element. Internally, the PIR detector contains a pyroelectric sensor made from pyroelectric materials, such as tri-glycine sulphate (TGS) or lithium tantalite, which change polarity when the temperature of the material changes due to thermal radiation). The sensor produces an electrical output signal when the temperature of the incident radiation changes. 
+
+The PIR was chosen because of the following characteristics:
+
+•	Small rectangular board, inexpensive, low-power and easy to use
+•	Digital output pulse high (5V) when triggered (motion detected) and digital low when idle (no motion detected)
+•	Sensitivity range between 7-20 feet (3-6 meters)
+•	Detection angle approximately 120°
+•	Operating power 5V-12V DC input voltages
+
+SOUND SENSOR
+
+Security events are initiated due to some sort of sound which includes gunshots, aggressive behavior, breaking the glass. The sound sensor uses a microphone which detects a sound. In essence, the sound sensor module is used to detect the intensity of sound employing a microphone to provide input to a buffer, a peak detector and an amplifier. The sound sensor is akin to the human ear; working on the same principles: a diaphragm (microphone) that captures the sound vibrations and changes them into signals (voltages). The microphone is essentially a magnet around which a metal wire is wound. When a sound signal hits the microphone the magnet within the senor vibrates and a voltage is produced in the coils. Then, rocesses an output voltage signal to a microcontroller. The sensor is capable of determining noise levels within DB’s or decibels at 3 kHz 6 kHz frequencies. Physically, the sound sensor includes three pins: Ground (GND), VCC (5V or 3.3V DC) and a digital signal output (DO). 
+
+The sound sensor was chosen because of the following characteristics:
+
+1.	An operating range between 3.3 V DC to 5.0 V DC
+1.	An operating current between 4-5 mA
+2.	A voltage gain of about 26 dB
+3.	Impedance of 2.2k Ohms
+4.	Frequency range between 16 to 20 kHz
+5.	And a noise to signal ratio of 54 dB.
+6.	Output model: digital switch outputs (0 and 1, high or low level)
+7.	PCB size: 3.4cm * 1.6cm
+
 PROJECT CIRCUIT GPIO.BOARD PIN CONNECTIONS:
 
 Raspberry Pi 4 Model B and Sensors Connections
