@@ -39,49 +39,49 @@ MAIDS (Meis Intrusion Detection System) real-world project satisfies the followi
 
 # **PROJECT DETAILS**
 
-1.	Name of Organization: 	        Humber College – Computer Engineering Technology
-2.	Project Title: 			MAIDS - CENG317 Project
-3.	Contact Person: 		Claudio F. Meis – N00674230
-4.	Telephone: 			437-230-4874
-5.	Email: 				cfpm@live.ca
-6.	Report Preparation Date: 	October 30, 2019
-7.	Project Start Date: 		September 6, 2019
-8.	Actual Start Date: 		September 6, 2019
-9.	Project End Date: 		October 30, 2019
-10.	Actual End Date: 		October 30, 2019
+* Name of Organization: 	Humber College – Computer Engineering Technology
+* Project Title:                MAIDS - CENG317 Project
+* Contact Person: 		Claudio F. Meis – N00674230
+* Telephone: 			437-230-4874
+* Email: 			cfpm@live.ca
+* Report Preparation Date: 	October 30, 2019
+* Project Start Date: 		September 6, 2019
+* Actual Start Date: 		September 6, 2019
+* Project End Date: 		October 30, 2019
+* Actual End Date: 		October 30, 2019
 
-**# PROJECT KEY ACTIVITIES**
+# **PROJECT KEY ACTIVITIES**
 
-1.	Project proposal.
-2.	Project schedule, Gantt chart.
-3.	Design the circuit and select the parts.
-4.	Components ordered and ready to build the circuit.
-5.	Design of your PCB board with Fritzing.
-6.	Breadboard test of designed circuit.
-7.	PCB board design.
-8.	Design of the PCB must finish.
-9.	Breadboard version of circuit must function.
-10.	Solder the PCB board starts.
-11.	PCB board testing should be completed.
-12.	Data communication to the embedded CPU board should be set up.
-13.	Enclosure design. 
-14.	Enclosure due and project should be finished and assembled together. 
-15.	Project demo.
-16.	Individual presentations and the final report due.
+* Project proposal.
+* Project schedule, Gantt chart.
+* Design the circuit and select the parts.
+* Components ordered and ready to build the circuit.
+* Design of your PCB board with Fritzing.
+* Breadboard test of designed circuit.
+* PCB board design.
+* Design of the PCB must finish.
+* Breadboard version of circuit must function.
+* Solder the PCB board starts.
+* PCB board testing should be completed.
+* Data communication to the embedded CPU board should be set up.
+* Enclosure design. 
+* Enclosure due and project should be finished and assembled together. 
+* Project demo.
+* Individual presentations and the final report due.
 
-**# PROJECT BLOCK DIAGRAM**
+# **PROJECT BLOCK DIAGRAM: HARDWARE/SOFTWARE**
 
 ![](https://github.com/srgawain2264/CENG317-MAIDS_PROJECT/blob/master/images/maids_blockdiagram2.png)
 
-**# PROJECT SCHEDULE: GANTT CHART**
+# **PROJECT SCHEDULE: GANTT CHART**
 
 ![](https://github.com/srgawain2264/CENG317-MAIDS_PROJECT/blob/master/images/maids_ganttchart.png)
  
-**# PROJECT MATERIALS LIST**
+# **PROJECT MATERIALS LIST**
 
 ![](https://github.com/srgawain2264/CENG317-MAIDS_PROJECT/blob/master/images/maids_raspi4.png)
 
-**## Raspberry Pi running Raspbian**
+## **Raspberry Pi 4 running Raspbian**
 
 * Raspberry Pi 4 Model B 2019 Quad Core 64 Bit WiFi Bluetooth (4GB)
 * 1.5GHz quad-core 64-bit ARM Cortex-A72 CPU 
@@ -94,7 +94,7 @@ MAIDS (Meis Intrusion Detection System) real-world project satisfies the followi
 
 ![](https://github.com/srgawain2264/CENG317-MAIDS_PROJECT/blob/master/images/maids_soundsensor.png)
 
-**## Sound Sensor**
+## **Sound Sensor**
 
 * DAOKI 5PCS High Sensitivity Sound Microphone Sensor Detection Module For Arduino AVR PIC 
 * Sensitivity adjustable
@@ -105,7 +105,7 @@ MAIDS (Meis Intrusion Detection System) real-world project satisfies the followi
 
 ![](https://github.com/srgawain2264/CENG317-MAIDS_PROJECT/blob/master/images/maids_buzzer.png)
 
-**## Passive Piezo Buzzer**
+## **Active Piezzo Buzzer**
 
 * GAOHOU 5V Passive Buzzer Piezo Speaker Play Song Melody Module for Arduino STM32
 * Operating voltage: 3.3 - 5.2VDC
@@ -113,7 +113,7 @@ MAIDS (Meis Intrusion Detection System) real-world project satisfies the followi
 
 ![](https://github.com/srgawain2264/CENG317-MAIDS_PROJECT/blob/master/images/maids_motionsensor.png)
 
-**## PIR (Passive Infrared Sensor) **
+## **Motion Sensor (PIR)**
 
 * Aukru 3X HC-SR501 Human Sensor Module Pyroelectric Infrared PIR  Sensor Detector 
 * Product Type: HC--SR501 Body Sensor Module
@@ -128,13 +128,13 @@ MAIDS (Meis Intrusion Detection System) real-world project satisfies the followi
 
 ![](https://github.com/srgawain2264/CENG317-MAIDS_PROJECT/blob/master/images/maids_jumpwires.png)
 
-**## Jumper Wires**
+## **Jumper Wires**
 
 * Quimat 65pcs Assorted Length Multicolored Solderless Flexible Breadboard Jumper Cable Wires Male to Male for Arduino, Raspberry Pi Model A/Model B 1 1+ 2 3/Computer Module/Zero QY20
 
 ![](https://github.com/srgawain2264/CENG317-MAIDS_PROJECT/blob/master/images/maids_pcbboard.png)
 
-**## Copper Covered PCB Printed Circuit Board **
+## **Copper PCB Board**
 
 * Aexit 5 Pcs Copper Cover Single Side PCB Printed Circuit Board 10cm x 7cm
 * Thickness (Approx.) : 1.5mm / 0.06";Material : FR-4, Copper Foil
@@ -143,7 +143,7 @@ MAIDS (Meis Intrusion Detection System) real-world project satisfies the followi
 * Color : Copper Tone
 * Net Weight : 80g
 
-**## Enable/Reset Alarm System Push Button**
+## **Push Button**
 
 * SunFounder Button Module for Arduino and Raspberry Pi
 * Module Size: 12x12x5 mm size
@@ -154,7 +154,7 @@ MAIDS (Meis Intrusion Detection System) real-world project satisfies the followi
 
 ![](https://github.com/srgawain2264/CENG317-MAIDS_PROJECT/blob/master/images/maids_ledmodule.png)
 
-**## SunFounder Dual Color LED Sensor Module for Arduino and Raspberry Pi**
+## **Dual Color LED Module**
 
 * Dual-color LED  capable of emitting light of two different colors (red and green).
 * The LED is a common cathode one.
@@ -164,7 +164,7 @@ MAIDS (Meis Intrusion Detection System) real-world project satisfies the followi
 
 ![](https://github.com/srgawain2264/CENG317-MAIDS_PROJECT/blob/master/images/maids_acrylicsheets.png)
 
-**## Falken Design Acrylic Sheet **
+## **Acrylic Sheets**
 
 * MT2447-1-8/1212 Acrylic White Sheet, Translucent 55%, 12" X 12", 1/8" Thick
 * Fabrication- ( easy to cut, drill, route and bend)
@@ -173,11 +173,11 @@ MAIDS (Meis Intrusion Detection System) real-world project satisfies the followi
 
 ![](https://github.com/srgawain2264/CENG317-MAIDS_PROJECT/blob/master/images/maids_sdhc32gbcard.png)
 
-**## Sandisk Extreme Pro **
+## **SDHC 32 GB Storage Card**
 
 * 32GB SDHC UHS-I Card (SDSDXXG-032G-GN4IN) [Newest Version]
 
-**## Miscellaneous Items:**	
+## **Miscellaneous Items**
 
 * Solder Iron 40 Watt
 * NR 211MP .035 inch. Flux-Cored Wire (10 lbs.)
