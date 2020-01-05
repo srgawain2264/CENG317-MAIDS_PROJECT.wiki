@@ -73,6 +73,34 @@ MAIDS (Meis Intrusion Detection System) real-world project satisfies the followi
 
 ![](https://github.com/srgawain2264/CENG317-MAIDS_PROJECT/blob/master/images/maids_blockdiagram2.png)
 
+# **PROJECT HARDWARE/SOFTWARE DESCRIPTION **
+
+In collaboration, MAIDS hardware and software work as follows:
+
+1.	Pressing the rocking switch to the ON position will provide the power to the MAIDS system and generate a signal to the output GPIO pin on which the green colored LED is located and lighting it a green color.
+2.	The main MAIDS software will run and generates a MAIDS welcoming screen with pertinent MAIDS system information for the user.
+3.	Thereafter, the MAIDS system program will display the message: “MAIDS Surveillance Mode - Arming...” 
+4.	Once system is armed, MAIDS warns the user by means of an audible message to clear the room and a countdown will commence (10 down to 1).
+5.	Once the countdown is over, the program will display the message: “MAIDS Surveillance Mode - Armed and Active...”; at this point, MAIDS will be activated and actively surveilling the space around it.
+6.	If motion or sound is detected by the motion (PIR) or sound sensors on the MAIDS PCB board, they will generate an input signal.
+7.	The motion/sound input signal will travel by wires to the GPIO pins, setup with the BOARD numbering system, of the Raspberry Pi 4 Model B designated as inputs.
+8.	The software will process the input signal on the particular input GPIO pin and provides the following response outputs:
+    a.	Audible messages are played stating that either motion or sound has been detected, that the intrusion is unlawful and that authorities are being notified.
+    b.	The green LED is then turned off and the red LED light turned ON, after which, the active buzzer is activated; both components will flash/buzz intermittently ON/OFF five times.
+    c.	Then, the following message is displayed: “Sending push notification to Android phone...” after which via the Internet the Pushover server is reached and made to originate a push notification to the user’s Android phone.
+    d.	Then, another message is displayed “Sending SMS notification to Android phone...”; again via the Internet, a Twilio (cloud communications platform as a service company) SMS server is reached and a SMS message is generated and sent to the user’s Android phone along with a confirmation message that is displayed on the screen (i.e. “Message sent ID: SM79c3534ddeb648ee898b7d4a0e76872f”)
+    e.	The software then displays the message “Sending Intrusion Alert to email...” and initiates the following sequence of events:
+      i.	Logs into the user’s email server with the user’s username and password
+      ii.	Runs a program named ‘fswebcam’ to take a picture of the intruder and adds intrusion information (time, place, address and alert message) onto the picture
+      iii.	Then, generates the email with picture which is then sent, along with an intrusion alert message, to the user’s email.
+    f.	 Immediately after the email is sent, the message “Appending Intrusion Alert to Database...” is displayed and the following takes place:
+    i.	A record of the intrusion stating intrusion id, time, place, person to contact, contact’s phone number and email is generated and saved onto the following databases:
+       1.	Text-based database
+       2.	MySQL database (entries accessible by browser)
+          a.	Once the entry is placed in the database, the program displays the following message: “Record inserted successfully into MAIDS-DB; MySQL connection – CLOSED”
+     g.	At this point, the message “Calling Android phone...” is displayed and a phone called is placed to the user via Twilio server; a confirmation of the call made is displayed on the screen (i.e. “Phone call ID: CA3c525429de7a5145939b559285c96095”
+     h.	Finally, a siren audible is blasted through the connected speakers to frighten the intruder.
+
 # **PROJECT SCHEDULE: GANTT CHART**
 
 ![](https://github.com/srgawain2264/CENG317-MAIDS_PROJECT/blob/master/images/maids_ganttchart.png)
