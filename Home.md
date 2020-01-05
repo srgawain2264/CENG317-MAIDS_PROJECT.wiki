@@ -87,6 +87,8 @@ Raspberry Pi running Raspbian
 	Two USB 3.0 and two USB 2.0 ports
 	Dual monitor support, at resolutions up to 4KVideoCore VI graphics supporting OpenGL ES 3.x4Kp60 hardware decode of HEVC video
 
+![](https://github.com/srgawain2264/CENG317-MAIDS_PROJECT/blob/master/images/maids_soundsensor.png)
+
 Sound Sensor
  	DAOKI 5PCS High Sensitivity Sound Microphone Sensor Detection Module For Arduino AVR PIC 
 	Sensitivity adjustable
@@ -95,14 +97,18 @@ Sound Sensor
 	Fixed bolt hole, convenient installation
 	Size:34mm*16mm*15mm(length*width*height)
 
+![](https://github.com/srgawain2264/CENG317-MAIDS_PROJECT/blob/master/images/maids_buzzer.png)
+
 Passive Piezo Buzzer
  	GAOHOU 5V Passive Buzzer Piezo Speaker Play Song Melody Module for Arduino STM32
 	Operating voltage: 3.3 - 5.2VDC
 	Operating Current: 25mA (max)
 
+![](https://github.com/srgawain2264/CENG317-MAIDS_PROJECT/blob/master/images/maids_motionsensor.png)
+
 PIR (Passive Infrared Sensor) 
 
- 	Aukru 3X HC-SR501 Human Sensor Module Pyroelectric Infrared PIR  Sensor Detector 
+ 	Aukru 3X HC-SR501 Human Sensor Module Pyroelectric Infrared PIR  Sensor Detector 
 	Product Type: HC--SR501 Body Sensor Module
 	Operating voltage range: DC 4.5-20V
 	Quiescent Current: <50uA 
@@ -113,8 +119,12 @@ PIR (Passive Infrared Sensor)
 	Angle Sensor: <100  cone angle
 	Lens size sensor: Diameter: 23mm (Default)
 
+![](https://github.com/srgawain2264/CENG317-MAIDS_PROJECT/blob/master/images/maids_jumpwires.png)
+
 Jumper Wires
  	Quimat 65pcs Assorted Length Multicolored Solderless Flexible Breadboard Jumper Cable Wires Male to Male for Arduino, Raspberry Pi Model A/Model B 1 1+ 2 3/Computer Module/Zero QY20
+
+![](https://github.com/srgawain2264/CENG317-MAIDS_PROJECT/blob/master/images/maids_pcbboard.png)
 
 Copper Covered PCB Printed Circuit Board 
 	Aexit 5 Pcs Copper Cover Single Side PCB Printed Circuit Board 10cm x 7cm
@@ -133,6 +143,8 @@ Enable/Reset Alarm System Push Button
 	PCB size: 2.0 x 2.0 cm
 	With power light and indicator of digital signal output
 
+![](https://github.com/srgawain2264/CENG317-MAIDS_PROJECT/blob/master/images/maids_ledmodule.png)
+
 SunFounder Dual Color LED Sensor Module for Arduino and Raspberry Pi
  		Dual-color LED  capable of emitting light of two different colors (red and green).
 	The LED is a common cathode one.
@@ -140,11 +152,15 @@ SunFounder Dual Color LED Sensor Module for Arduino and Raspberry Pi
 	3-Pin anti-reverse cable included
 	Working voltage: 3-5V DC
 
+![](https://github.com/srgawain2264/CENG317-MAIDS_PROJECT/blob/master/images/maids_acrylicsheets.png)
+
 Falken Design Acrylic Sheet 
  		WT2447-1-8/1212 Acrylic White Sheet, Translucent 55%, 12" X 12", 1/8" Thick
 	Fabrication- ( easy to cut, drill, route and bend)
 	Glossy and shiny surface
 	Weatherproof and UV stable (for inside or outside projects)
+
+![](https://github.com/srgawain2264/CENG317-MAIDS_PROJECT/blob/master/images/maids_sdhc32gbcard.png)
 
 Sandisk Extreme Pro 
  		32GB SDHC UHS-I Card (SDSDXXG-032G-GN4IN) [Newest Version]
@@ -165,42 +181,8 @@ Miscellaneous Items:		Solder Iron 40 Watt
 
 PROJECT BUDGET:
 
-Item Description	No. of Units	Total Cost (CDN  $)
-1	Raspberry Pi 4 Model B (2GB) Running Raspbian	1	65.95
-2	Falken Design WT2447-1-8/1212 Acrylic White Sheet, Translucent 55%, 12" X 12", 1/8" Thick	1	13.78
-3	Willwin 5pcs High Sensitivity Sound Microphone Sensor Detection Module For Arduino AVR PIC	5	11.98
-4	Uxcell A14092500ux0825 DIY Project DC3-24V Continuous Sound Alarm Buzzer, Black, 2 Piece	1	7.24
-5	Robojax Hc-Sr505 Pir (Passive Infrared) Motion Infrared Sensor Module	1	11.40
-6	120pcs 20cm Length Jumper Wires/Dupont Cable Multicolored(10 Color) 40pin M To F, 40pin M To M, 40pin F To F For Breadboard/Arduino Based/DIY/Raspberry Pi 2 3/Robot Ribbon Cables Ki	1	9.99
-7	Morris 70165 SPST Miniature Push Button, Maintained Contact, On-Off With 6" Leads, Black	1	12.24
-8	Wifi Wireless Transceiver	1	17.00
-9	Smraza Compatible With Raspberry Pi 4 Power Supply With ON/Off Switch, 5V 3A USB-C Charger Adapter For Raspberry Pi 4 Model B 1GB / 2GB / 4GB Version	1	13.59
-10	M3 Nylon Hex Standoff Plastic Thread Motherboard Spacer Prototyping Accessories For PCB, Quadcopter Drone, Computer & Circuit Board Assortment Kit (M3 Male Female ; Black)	1	11.62
-11	Sandisk Extreme Pro 32GB SDHC UHS-I Card (SDSDXXG-032G-GN4IN) [Newest Version]	1	19.20
-12	MG Chemicals 500 Series Copper Clad Prototyping Board With 1-Ounce Copper, 1/32-Inch Copper Thick, 2 Side, 6-Inch Length X 4-Inch Width, FR4	1	10.32
-13	Mini Drill Black Portable Handheld Drill Metal Hole Punch Machine Hand Tools For Ordinary Wood Plastic Acrylic Books Voucher Books	1	9.79
-14	BB830 Solderless Breadboard - White	1	9.60
-	Part: S6104-Nd
-Mfg : Sullins Connector Solutions / Pptc202lfbn-Rc
-Desc: Conn Hdr 40pos 0.1 Tin Pcb 3.28000 3.28
-Coo : Taiwan Eccn: Ear99 Htsus: 8536.69.4040
-Lead Free Rohs3 Comp Reach Unaffected Jan-2019	1	2.29
-15	Part: S7035-Nd
-Mfg : Sullins Connector Solutions / Pppc021lfbn-Rc
-Desc: Conn Hdr 2pos 0.1 Gold Pcb 0.45200 4.52
-Coo : Taiwan Eccn: Ear99 Htsus: 8536.69.4040
-Lead Free Rohs3 Comp Reach Unaffected Jan-2019	8	4.52
-16	Part: S7036-Nd
-Mfg : Sullins Connector Solutions / Pppc031lfbn-Rc
-Desc: Conn Hdr 3pos 0.1 Gold Pcb 0.53000 1.59
-Coo : Taiwan Eccn: Ear99 Htsus: 8536.69.4040
-Lead Free Rohs3 Comp Reach Unaffected Jan-2019	3	1.59
-17	Part: S7002-Nd
-Mfg : Sullins Connector Solutions / Pptc041lfbn-Rc
-Desc: Conn Hdr 4pos 0.1 Tin Pcb 0.65000 1.30
-Coo : Taiwan Eccn: Ear99 Htsus: 8536.69.4040
-Lead Free Rohs3 Comp Reach Unaffected Jan-2019	4	1.38
-TOTAL PROJECT COST	233.48
+![](https://github.com/srgawain2264/CENG317-MAIDS_PROJECT/blob/master/images/maids_budget1.png)
+![](https://github.com/srgawain2264/CENG317-MAIDS_PROJECT/blob/master/images/maids_budget2.png)
 
 PROJECT CIRCUIT GPIO.BOARD PIN CONNECTIONS:
 
