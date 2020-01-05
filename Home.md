@@ -193,14 +193,14 @@ MAIDS (Meis Intrusion Detection System) real-world project satisfies the followi
 * Conn Hdr 2pos 0.1 Gold Pcb 0.45200 4.52
 * Conn Hdr 3pos 0.1 Gold Pcb 0.53000 1.59	
 
-PROJECT BUDGET:
+# **PROJECT BUDGET**
 
 ![](https://github.com/srgawain2264/CENG317-MAIDS_PROJECT/blob/master/images/maids_budget1.png)
 ![](https://github.com/srgawain2264/CENG317-MAIDS_PROJECT/blob/master/images/maids_budget2.png)
 
-CPU BOARD/SENSORS SELECTION CRITERIA AND FUNCTIONS
+# **CPU BOARD/SENSORS SELECTION CRITERIA AND FUNCTIONS**
 
-CPU BOARD 
+## **CPU BOARD **
 The Raspberry Pi is an affordable ($65 CAD) ARM based credit card sized (3.4 x 2.2 x 0.4 inches weighing 46 grams (1.62 ounces)) SBC (Single Board Computer) created by Raspberry Pi Foundation. Raspberry Pi runs Debian based GNU/Linux operating system Raspbian and ports of many other OSes exist for this SBC.
 The Raspberry Pi 4 Model B 2019 was chosen because of the following characteristics:
 
@@ -214,7 +214,7 @@ The Raspberry Pi 4 Model B 2019 was chosen because of the following characterist
 * Ethernet capable: communication with Twilio for Phone and SMS alerts
 * Bluetooth capable: integration of speakers for instruction/warning audible
 
-PIR SENSOR
+## **PIR SENSOR**
 
 PIR devices is used to detect a person moving in/out of the detection zone with high reliability. Positive/negative thermal radiation change in contrast to a background, focused by the Fresnel lens, triggers the sensor element. Internally, the PIR detector contains a pyroelectric sensor made from pyroelectric materials, such as tri-glycine sulphate (TGS) or lithium tantalite, which change polarity when the temperature of the material changes due to thermal radiation). The sensor produces an electrical output signal when the temperature of the incident radiation changes. 
 
@@ -226,7 +226,7 @@ The PIR was chosen because of the following characteristics:
 * Detection angle approximately 120°
 * Operating power 5V-12V DC input voltages
 
-SOUND SENSOR
+## **SOUND SENSOR**
 
 Security events are initiated due to some sort of sound which includes gunshots, aggressive behavior, breaking the glass. The sound sensor uses a microphone which detects a sound. In essence, the sound sensor module is used to detect the intensity of sound employing a microphone to provide input to a buffer, a peak detector and an amplifier. The sound sensor is akin to the human ear; working on the same principles: a diaphragm (microphone) that captures the sound vibrations and changes them into signals (voltages). The microphone is essentially a magnet around which a metal wire is wound. When a sound signal hits the microphone the magnet within the senor vibrates and a voltage is produced in the coils. Then, processes an output voltage signal to a microcontroller. The sensor is capable of determining noise levels within DB’s or decibels at 3 kHz 6 kHz frequencies. Physically, the sound sensor includes three pins: Ground (GND), VCC (5V or 3.3V DC) and a digital signal output (DO). 
 
@@ -241,14 +241,14 @@ The sound sensor was chosen because of the following characteristics:
 * Output model: digital switch outputs (0 and 1, high or low level)
 * PCB size: 3.4cm * 1.6cm
 
-PROJECT CIRCUIT GPIO.BOARD PIN CONNECTIONS:
+# **PROJECT CIRCUIT GPIO.BOARD PIN CONNECTIONS:**
 
-Raspberry Pi 4 Model B and Sensors Connections
-Sensor	        Sensor Pin	RP4 Pin	Sensor Pin	RP4 Pin	Sensor Pin	RP4 Pin
-Motion Sensor	VCC	        5V	MIDDLE PIN 	PIN 29	GND	        GND
-LED 	        GREEN	        PIN 9	RED	        PIN 11	GND	        GND
-Buzzer	        -VE PIN 	GND	+VE PIN 	PIN 33		
-Sound Sensor	VCC	        5V	GND	        GND	D0	        PIN 31
+### **Raspberry Pi 4 Model B and Sensors Connections**
+### **Sensor	        Sensor Pin	RP4 Pin	     Sensor Pin	     RP4 Pin	  Sensor Pin	RP4 Pin**
+Motion Sensor	VCC	        5V	     MIDDLE PIN 	PIN 29	  GND	        GND
+LED 	        GREEN	        PIN 9	     RED	        PIN 11	  GND	        GND
+Buzzer	        -VE PIN 	GND	     +VE PIN 	        PIN 33		
+Sound Sensor	VCC	        5V	     GND	        GND	  D0	        PIN 31
 Push Button	VCC	        5V	SIGNAL PIN 	PIN 7
 
 Expected outcome:
