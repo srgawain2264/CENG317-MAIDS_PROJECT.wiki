@@ -14,7 +14,7 @@ Break-ins occur every 90 seconds in Canada. [1] According to the Canadian Centre
 
 The aim of the project was to build an affordable, reliable and simple self-monitoring home/business intruder detection system based on the Raspberry Pi 4 platform, motion (Passive Infrared Sensor) and sound sensors, and connected to the internet (IoT) to deliver home/business intrusion alerts via email (with intrusion picture), Android push notifications, phone call and SMS messaging after detecting an authenticated intrusion. The system was completed in the period between September 6, 2019 and October 30, 2019, delivering a human intrusion detection system using sound or infrared detection sensors with intrusion alerts delivered in real-time. 
 
-**# PROJECT BACKGROUND**
+# **PROJECT BACKGROUND**
 
 Break-ins occur every 90 seconds in Canada. [1] In 2015, statistics Canada showed that there were 159,338 burglaries across Canada and all types of properties. That is 444 reported burglaries per 100,000 persons. In other words, 4% of all Canadian households were burglarized; that is to say 1 out of 28 households were burglarized across the country. [2]
 
@@ -26,7 +26,7 @@ Taking into account the abovementioned statistics, it is not surprising that hom
 
 According to research studies, homes with a monitored security system are 2.2 times less likely to be burglarized, and business with a monitored security system are 4.5 times less likely to be burglarized. In addition, 85% of police chiefs recommend the installation of monitored security systems.
 
-**# PROJECT OBJECTIVES**
+# **PROJECT OBJECTIVES**
 
 MAIDS (Meis Intrusion Detection System) real-world project satisfies the following requirements:
 1.	Provide an affordable (under $250) home or business intrusion detection system (IDS).
@@ -37,7 +37,7 @@ MAIDS (Meis Intrusion Detection System) real-world project satisfies the followi
 6.	Provide database information for authorities use.
 7.	No contract required.
 
-**# PROJECT DETAILS**
+# **PROJECT DETAILS**
 
 1.	Name of Organization: 	        Humber College – Computer Engineering Technology
 2.	Project Title: 			MAIDS - CENG317 Project
