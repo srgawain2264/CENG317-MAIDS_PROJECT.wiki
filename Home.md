@@ -569,10 +569,12 @@ The most important aspects of the project are as follows:
 
 ***
 
-APPENDIX 1: RASPBERRY PI 4 MODEL B GPIO PINOUT REFERENCE
+# **APPENDIX 1: RASPBERRY PI 4 MODEL B GPIO PINOUT REFERENCE**
 
 ![](https://github.com/srgawain2264/CENG317-MAIDS_PROJECT/blob/master/SCHEMATICS%20AND%20PCB%20BOARD/raspberry4-GPIO.png)
- 
+
+***
+
 # **APPENDIX 2: SOFTWARE INSTALLATION GUIDE**
 
 Setup Raspberry Pi 4 with Raspbian OS 
@@ -680,7 +682,9 @@ Ring Alarm	$5–$15/mo.	DIY	Yes	•	Affordable equipment
 
 [8] Additive manufacturing — General Principles — Overview of process categories and feedstock". ISO/ASTM International Standard. 17296-2:2015(E). 2015.
 
-APPENDIX 6: DUAL COLOR LED DATASHEET
+***
+
+# **APPENDIX 6: DUAL COLOR LED DATASHEET**
 Dual-Color LED
 Introduction
 A dual-color light emitting diode (LED) is capable of emitting two different colors of light, typically red and green, rather than only one color. It is housed in a 3mm or 5mm epoxy package. It has 3 leads; common cathode or common anode is available. A dual-color LED features two LED terminals, or pins, arranged in the circuit in anti-parallel and connected by a cathode/anode. Positive voltage can be directed towards one of the LED terminals, causing that terminal to emit light of the corresponding color; when the direction of the voltage is reversed, the light of the other color is emitted. In a dual-color LED, only one of the pins can receive voltage at a time. As a result, this type of LED frequently functions as indicator lights for a variety of devices, including televisions, digital cameras, and remote controls.
@@ -824,7 +828,9 @@ if __name__ == "__main__":
 
 Copyright © 2012 - 2016 SunFounder. All Rights Reserved.
 
-APPENDIX 7: BUZZER DATASHEET
+***
+
+# **APPENDIX 7: BUZZER DATASHEET**
 
 Introduction
 Buzzers can be categorized as active buzzers and passive ones (See the following picture).
@@ -932,6 +938,8 @@ delay(2);//wait for 2ms
 
 Copyright © 2012 - 2016 SunFounder. All Rights Reserved.
 
+
+***
 
 
 
