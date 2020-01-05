@@ -8,71 +8,7 @@ Break-ins occur every 90 seconds in Canada. [1] According to the Canadian Centre
 ![](https://github.com/srgawain2264/CENG317-MAIDS_PROJECT/blob/master/images/maids_tableofcontents2.png)
 
 
-PROJECT HIGHLIGHTS:	18
-1.	Setup GitHub Account: Display project work on GitHub.	18
-2.	Proposal/Schedule:	18
-3.	Circuit Design:	18
-4.	Select/Order Parts:	18
-5.	Write Code:	18
-6.	Breadboard Build:	18
-7.	Breadboard/Python Testing:	18
-8.	PCB Board Design:	19
-9.	Solder PCB Board:	19
-10.	Test PCB:	19
-11.	Setup IoT:	19
-12.	Design Enclosure:	19
-13.	Assemble Project:	19
-14.	Setup LAMP Stack:	19
-15.	PHP/MySQL web page:	19
-16.	Demo:	19
-17.	Presentation/Final Report:	19
-PROJECT ISSUES/CHALLENGES:	19
-1.	Sensitivity Adjustments:	19
-2.	False Alarms:	19
-3.	Overlapping Leads:	19
-4.	Sensor Threshold:	19
-PROJECT PROPOSED IMPROVEMENTS:	19
-1.	Tamper Proof:	19
-2.	Protective Covering:	19
-3.	Power Supply/Batteries	19
-4.	2-way calling:	19
-5.	Remote Arming/Disarming:	19
-6.	Away Mode:	19
-7.	Central Monitoring:	19
-8.	Keypad Authentication:	20
-9.	Add-ons and Integrations:	20
-PROJECT BEST PRACTICES:	20
-a.	Optimal Placement:	20
-b.	Optimal Angle:	20
-c.	Minimum Height:	20
-d.	Pet Proofing:	20
-e.	Designated Surveillance Areas:	20
-DECLARATION:	20
-MAIDS APPENDIX 1: RASPBERRY PI 4 MODEL B GPIO PINOUT REFERENCE	21
-MAIDS APPENDIX 2: SOFTWARE INSTALLATION GUIDE	22
-Setup Raspberry Pi 4 with Raspbian OS	22
-LAMP Installation	22
-APPENDIX 3: DESIGN PROTOTYPE CIRCUIT	23
-Using GPIO.BOARD Pins (Input and Output sources) (GPIO.BOARD)	23
-APPENDIX 4: MAIDS COMPARISON OF PRODUCTS IN MARKET	25
-APPENDIX 5: PROJECT REFERENCES	26
-APPENDIX 6: DUAL COLOR LED DATASHEET	27
-APPENDIX 7: BUZZER DATASHEET	33
-
-
-
-
-
- 
- 	
-MAIDS FINAL REPORT
-MEIS-Alert Intrusion Detection System
-Designed/Implemented by: Claudio F. Meis
-Student No.: N00674230 - Course: CENG317
-Professor: Austin Tian
-School: Humber College
-Program: Computer Engineering Technology
-
+![](https://github.com/srgawain2264/CENG317-MAIDS_PROJECT/blob/master/images/maids_projectheading.png)
 
 PROJECT SUMMARY
 
