@@ -284,7 +284,7 @@ The sound sensor was chosen because of the following characteristics:
 
 ## **Software Development Technique**
 
-### **Agile	**
+### **Agile**
 Agile was chosen for the following reasons:
 * Continual software develop.
 * Easily incorporated changing requirements.
@@ -318,246 +318,226 @@ Agile was chosen for the following reasons:
 * Assemble all components together
 * Present project, demo project and hand in final report.
 
-	Revision and Focus:
-
-PROJECT OUTPUTS ON GitHub:
+# **PROJECT OUTPUTS ON GitHub**
 
 GitHub Link:	https://github.com/srgawain2264/CENG317-MAIDS_PROJECT
 
-Project Proposal:
+## **Project Proposal:**
 Document Type: Word Document (.docx)
 Link/File Name: MAIDS PROJECT PROPOSAL 2019.docx
 Description: MAIDS Project Proposal
 Metrics: Site: github.com Views: 1 Unique Visitors: 1
 
-Schedule: Gantt chart
+## **Schedule: Gantt chart**
 Document Type: Word Document (.docx)
 Link/File Name: MAIDS TENTATIVE PROJECT BUDGET2.docx
 Description: MAIDS Project Budget
 Metrics: Site: github.com Views: 1 Unique Visitors: 1
 
-Fritzing Circuit:
+## **Fritzing Circuit:**
 Document Type: Frtitzing (.fzz)
 Link/File Name: MAIDS FINAL CIRCUITD DESIGN 12-10-2019.fzz
 Description: Fritzing circuit design.
 Metrics: Site: github.com Views: 1 Unique Visitors: 1
 
-Breadboard Circuit:
+## **Breadboard Circuit:**
 Document Type: .pdf
 Link/File Name: breadboard.pdf
 Description: Breadboard Circuit Design.
 Metrics: Site: github.com Views: 1 Unique Visitors: 1
 
-Project Schematics:
+## **Project Schematics:**
 Document Type: .pdf
 Link/File Name: schematics.pdf
 Description: MAIDS schematics Circuit Design.
 Metrics: Site: github.com Views: 1 Unique Visitors: 1
 
-PCB Board Design:
+## **PCB Board Design:**
 Document Type: .pdf
 Link/File Name: pcb board.pdf
 Description: PCB Board Circuit Design.
 Metrics: Site: github.com Views: 1 Unique Visitors: 1
 
-Protective Case Design:
+## **Protective Case Design:**
 Document Type: .pdf, .cdr, .svg
 Link/File Name: MAIDS CASE 5 FINAL a.pdf
 Description: MAIDS Protective Enclosure.
 Metrics: Site: github.com Views: 1 Unique Visitors: 1
 
-Bracket Design:
+## **Bracket Design:**
 Document Type: .skb, .stl, . dae
 Link/File Name: Brackets
 Description: Side/Corner Brackets.
 Metrics: Site: github.com Views: 1 Unique Visitors: 1
 
-Webcam Holder Design:
+## **Webcam Holder Design:**
 Document Type: .skb, .stl, . dae
 Link/File Name: webcam_holder.skb
 Description: Webcma Holder Bracket.
 Metrics: Site: github.com Views: 1 Unique Visitors: 1
 
-Python Code:
+## **Python Code:**
 Document Type: Python (.py)
 Link/File Name: maids_final_python_code_22102019.py
 Description: MAIDS Python Code.
 Metrics: Site: github.com Views: 1 Unique Visitors: 1
 
-Text Intrusion Database:
+## **Text Intrusion Database:**
 Document Type: Text (.txt)
 Link/File Name: maids_alarm_record.txt
 Description: MAIDS Text-Based Database.
 Metrics: Site: github.com Views: 1 Unique Visitors: 1
 
-Web Page Database View:
+## **Web Page Database View:**
 Document Type: Web Page (.html)
 Link/File Name: maidsintrusion.php
 Description: MAIDS Web Page Database Log.
 Metrics: Site: github.com Views: 1 Unique Visitors: 1
 
-Software List:
+## **Software List:**
 Document Type: Text (.txt)
 Link/File Name: Software
 Description: MAIDS Software List.
 Metrics: Site: github.com Views: 1 Unique Visitors: 1
 
-Research References:
+## **Research References:**
 Document Type: Text (.txt)
 Link/File Name: maids research references.txt
 Description: MAIDS Research References List
 Metrics: Site: github.com Views: 1 Unique Visitors: 1
 
-MAIDS Read-Me:
+## **MAIDS Read-Me:**
 Document Type: .md
 Link/File Name: README.md
 Description: MAIDS Logo and Information File.
 Metrics: Site: github.com Views: 1 Unique Visitors: 1
 
-MAIDS Testing Video:	Document Type: .mp4
+## **MAIDS Testing Video:**	
+Document Type: .mp4
 Link/File Name: video-1571718405.mp4
 Description: MAIDS Sound/Motion Test 1 video.
 Metrics: Site: github.com Views: 1 Unique Visitors: 1
 
-PHP/MySQL Based MAIDS Intrusion Log Database	Document Type: .php
+## **PHP/MySQL Based MAIDS Intrusion Log Database	**
+Document Type: .php
 Link/File Name: insertmysql.php
 Description: PHP.MySQL based web page database. 
 Metrics: Site: github.com Views: 1 Unique Visitors: 1
 
-PROJECT OUTCOMES:
+# **PROJECT OUTCOMES**
 
-Surveillance Capabilities
+## **Surveillance Capabilities**
 Motion and sound sensor devices within MAIDS cause the initiation of a local audible/visible alarm.
 
-Multi-channel Alerts
+## **Multi-channel Alerts**
 Transmission of alarm alerts to home/business owner, police department or central monitoring station via email (with picture), Android Push Notifications, SMS Messaging and phone calls.
 
-Sound Sensing Unit
+## **Sound Sensing Unit**
 A sound sensing device that has the ability to detect continuous attack noises in the audio frequency range up to 10 kHz.
 
-Motion Sensing Unit
+## **Motion Sensing Unit**
 A motion sensing device that has the ability to detect distinguish between object movement and human movement, cover a motion cone of 110°, distance of up to 7 meters within operating temperature from -20° to +80° Celsius and low power consumption of 65mA.
 
-Signal Processing Circuitry
+## **Signal Processing Circuitry**
 Provides separate signal processing circuitry for independent sensing microphone and PIR motion sensor.
 
-Intrusion Alarm System
+## **Intrusion Alarm System**
 Intended for use in intrusion alarm systems to provide premise-protection (home/business) of spaces and other secure areas
 
-Visual Capabilities
+## **Visual Capabilities**
 The camera takes a photographic record of the event and intruder when the alarm is activated providing a caption containing time of entry, place of entry and address of home/business. Photographic/video record is included in email message to the owner and can help law enforcement track down potential criminals or trespassers.
 
-EMI Resistance
+## **EMI Resistance**
 A sound sensing device that will not enter the alarm state when subjected to moderate levels of radiated electromagnetic fields and conducted interference.
 
-Reliability of the device
+## **Reliability of the device**
 MAIDS performed reliably in 50 out of 54 trial runs.
 
-Control Unit
+## **Control Unit**
 Raspberry Pi 4, Python Code and Sound/Motion sensing devices that provides the electronic circuitry to process the signal from the sensor and initiate an alarm signal when attack noises are detected.
 
-Secure Mode (All-Safe Mode)	
+## **Secure Mode (All-Safe Mode)**	
 Sound/Motion sensing system where all sensors and control unit are active and ready to respond to attack sounds and motions.
 
-Strategic Placement of Components
+## **Strategic Placement of Components**
 Electronic alarm sensors strategically placed so that they can monitor conditions that require security alerts.
 
-Enclosure Protection	
+## **Enclosure Protection**	
 Designed MAIDS case to protect equipment from damage.
 
-User Information
-	The following information items shall be among those supplied to the user by the manufacturer/distributor: 
-1.	Full installation and operating instructions.
-2.	The sound sensing frequency range (<10 kHz).
-3.	The options incorporated into the device (multi-channel notifications).
-4.	The power rating (65mA).
-5.	The voltage rating (+5V).
-6.	The temperature operative range (-20°- - +80°C).
-7.	Maximum operational period under standby power.
-8.	Certification of compliance with this standard.
+## **User Information**
 
-Web-based Intrusion Database Log
+The following information items shall be among those supplied to the user by the manufacturer/distributor: 
+* Full installation and operating instructions.
+* The sound sensing frequency range (<10 kHz).
+* The options incorporated into the device (multi-channel notifications).
+* The power rating (65mA).
+* The voltage rating (+5V).
+* The temperature operative range (-20°- - +80°C).
+* Maximum operational period under standby power.
+* Certification of compliance with this standard.
+
+## **Web-based Intrusion Database Log**
 Designed and implemented a web-based intrusion database log developed with PHP and MySQL.
 
-PROJECT HIGHLIGHTS:
+# **PROJECT HIGHLIGHTS**
 
 The most important aspects of the project are as follows:
 
-1.	Setup GitHub Account: Display project work on GitHub.
-2.	Proposal/Schedule: Project proposal and Project schedule.
-3.	Circuit Design: Design the MAIDS circuit.
-4.	Select/Order Parts: Select and order components for MAIDS.
-5.	Write Code: Write motion/sound sensor Python code for project.
-6.	Breadboard Build: Build breadboard circuit
-7.	Breadboard/Python Testing: Python code/breadboard testing.
-8.	PCB Board Design: Design PCB board with Fritzing.
-9.	Solder PCB Board: Solder PCB Board components.
-10.	Test PCB: Test PCB board.
-11.	Setup IoT: Setup data communication to Raspberry Pi 4.
-12.	Design Enclosure: Design MAIDS enclosure. 
-13.	Assemble Project: Assemble all parts of MAIDS project. 
-14.	Setup LAMP Stack: Setup LAMP stack to use web page access to MAIDS intrusion database log.
-15.	PHP/MySQL web page: Save-to/display MySQL database intrusion log.
-16.	Demo: Demo project.
-17.	Presentation/Final Report: MAIDS class presentation and hand-in final MAIDS report
+* Setup GitHub Account: Display project work on GitHub.
+* Proposal/Schedule: Project proposal and Project schedule.
+* Circuit Design: Design the MAIDS circuit.
+* Select/Order Parts: Select and order components for MAIDS.
+* Write Code: Write motion/sound sensor Python code for project.
+* Breadboard Build: Build breadboard circuit
+* Breadboard/Python Testing: Python code/breadboard testing.
+* PCB Board Design: Design PCB board with Fritzing.
+* Solder PCB Board: Solder PCB Board components.
+* Test PCB: Test PCB board.
+* Setup IoT: Setup data communication to Raspberry Pi 4.
+* Design Enclosure: Design MAIDS enclosure. 
+* Assemble Project: Assemble all parts of MAIDS project. 
+* Setup LAMP Stack: Setup LAMP stack to use web page access to MAIDS intrusion database log.
+* PHP/MySQL web page: Save-to/display MySQL database intrusion log.
+* Demo: Demo project.
+* Presentation/Final Report: MAIDS class presentation and hand-in final MAIDS report
 
-PROJECT ISSUES/CHALLENGES:
+# **PROJECT ISSUES/CHALLENGES**
 
-1.	Sensitivity Adjustments: Adjusting the sensitivity of the motion sensor can be tricky with sensor potentiometers.
-2.	False Alarms: Improper installation of the device (common traffic area/improper heights) can lead to a false detection caused by the movement of objects such as pets, blinds, and curtains within the range of a motion detector.
-3.	Overlapping Leads: PCB board design has to take into consideration short-circuits created between leads and placed in different layers.
-4.	Sensor Threshold: Adjusting the sensor’s threshold of allowed movement so that small movements in the room from events such as blind movement do not constantly set the alarm system off.
+* Sensitivity Adjustments: Adjusting the sensitivity of the motion sensor can be tricky with sensor potentiometers.
+* False Alarms: Improper installation of the device (common traffic area/improper heights) can lead to a false detection caused by the movement of objects such as pets, blinds, and curtains within the range of a motion detector.
+* Overlapping Leads: PCB board design has to take into consideration short-circuits created between leads and placed in different layers.
+* Sensor Threshold: Adjusting the sensor’s threshold of allowed movement so that small movements in the room from events such as blind movement do not constantly set the alarm system off.
 
-PROJECT PROPOSED IMPROVEMENTS:
+# **PROJECT PROPOSED IMPROVEMENTS**
 
-1.	Tamper Proof: Provide some type of alert if the alarm device has been tampered with or opened.
-2.	Protective Covering: Provide protective covering for surface-mounted contact switches, wire connections, and wire distributions. These protective coverings must be strong enough to withstand damage due to collisions and bumps.
-3.	Power Supply/Batteries: Alarm sensors need a power supply that cannot be interrupted. Backups and/or batteries will be required.
-4.	2-way calling: configured to allow two-way calling with your alarm company. This will allow you to speak to your security system provider without picking up the phone.
-5.	Remote Arming/Disarming: Remote arming/disarming IoT circuit.
-6.	Away Mode: Provide and automatic Away Mode - the system assumes that you are out of the house, and will therefore enable all sensors between certain daily hours.
-7.	Central Monitoring: Provide a central monitoring station connected to the home/business security system for action in times of emergency. 
-8.	Keypad Authentication: Addition of a keypad for authentication, arming/disarming of MAIDS.
-9.	Add-ons and Integrations: Allow users to create custom zones using a combination of sensors and cameras.
+* Tamper Proof: Provide some type of alert if the alarm device has been tampered with or opened.
+* Protective Covering: Provide protective covering for surface-mounted contact switches, wire connections, and wire distributions. These protective coverings must be strong enough to withstand damage due to collisions and bumps.
+* Power Supply/Batteries: Alarm sensors need a power supply that cannot be interrupted. Backups and/or batteries will be required.
+* 2-way calling: configured to allow two-way calling with your alarm company. This will allow you to speak to your security system provider without picking up the phone.
+* Remote Arming/Disarming: Remote arming/disarming IoT circuit.
+* Away Mode: Provide and automatic Away Mode - the system assumes that you are out of the house, and will therefore enable all sensors between certain daily hours.
+* Central Monitoring: Provide a central monitoring station connected to the home/business security system for action in times of emergency. 
+* Keypad Authentication: Addition of a keypad for authentication, arming/disarming of MAIDS.
+* Add-ons and Integrations: Allow users to create custom zones using a combination of sensors and cameras.
 
-PROJECT BEST PRACTICES:
+# **PROJECT BEST PRACTICES**
 
-a.	Optimal Placement: The optimal place to install MAIDS is in a corner, so the 90 degrees of coverage run along each wall, effectively covering the maximum amount of space.
-b.	Optimal Angle: Motion detectors take a longer time to react to someone walking in a straight line directly towards the motion detector’s lens, therefore, motion detectors are best suited to detecting movement made across the room, parallel to the lens.
-c.	Minimum Height: Install motion sensors at a height between 7 and 8 feet above the ground pointing downwards at an angle to cover the room.
-d.	Pet Proofing: Pet-proof motion detectors require a minimum of six feet between the motion detector and the animal to be effective so base your height placement on the height of your cat/dog at his tallest point when standing or jumping, depending on temperament.
-e.	Designated Surveillance Areas: Confine pets to areas that are not covered by your motion sensors while you are away.
+* Optimal Placement: The optimal place to install MAIDS is in a corner, so the 90 degrees of coverage run along each wall, effectively covering the maximum amount of space.
+* Optimal Angle: Motion detectors take a longer time to react to someone walking in a straight line directly towards the motion detector’s lens, therefore, motion detectors are best suited to detecting movement made across the room, parallel to the lens.
+* Minimum Height: Install motion sensors at a height between 7 and 8 feet above the ground pointing downwards at an angle to cover the room.
+* Pet Proofing: Pet-proof motion detectors require a minimum of six feet between the motion detector and the animal to be effective so base your height placement on the height of your cat/dog at his tallest point when standing or jumping, depending on temperament.
+* Designated Surveillance Areas: Confine pets to areas that are not covered by your motion sensors while you are away.
 
-DECLARATION:
+# **DECLARATION**
 
-I declare that the information provided in this final report is true and accurate to the best of my knowledge. 
+## **I declare that the information provided in this final report is true and accurate to the best of my knowledge. **
 
-Name: Claudio F. Meis
-Date: November 11, 2019
+## **Name: Claudio F. Meis**
+## **Date: November 11, 2019**
  
 MAIDS APPENDIX 1: RASPBERRY PI 4 MODEL B GPIO PINOUT REFERENCE
 
-Wedge Silk	Python (BCM)	WiringPi GPIO	Name	P1 Pin Number	Name	WiringPi GPIO	Python (BCM)	Wedge Silk
-			3.3v DC Power	1	2	5v DC Power			
-SDA		8	GPIO02 (SDA1, I2C)	3	4	5v DC Power			
-SCL		9	GPIO03 (SCL1, I2C)	5	6	Ground			
-G4	4	7	GPIO04 (GPIO_GCLK)	7	8	GPIO14 (TXD0)	15		TXO
-			Ground	9	10	GPIO15 (RXD0)	16		RXI
-G17	17	0	GPIO17 (GPIO_GEN0)	11	12	GPIO18 (GPIO_GEN1)	1	18	G18
-G27	27	2	GPIO27 (GPIO_GEN2)	13	14	Ground			
-G22	22	3	GPIO22 (GPIO_GEN3)	15	16	GPIO23 (GPIO_GEN4)	4	23	G23
-			3.3v DC Power	17	18	GPIO24 (GPIO_GEN5)	5	24	G24
-MOSI		12	GPIO10 (SPI_MOSI)	19	20	Ground			
-MISO		13	GPIO09 (SPI_MISO)	21	22	GPIO25 (GPIO_GEN6)	6	25	G25
-CLK		(no worky 14)	GPIO11 (SPI_CLK)	23	24	GPIO08 (SPI_CE0_N)	10		CD0
-			Ground	25	26	GPIO07 (SPI_CE1_N)	11		CE1
-IDSD		30	ID_SD (I2C ID EEPROM)	27	28	ID_SC (I2C ID EEPROM)	31		IDSC
-G05	5	21	GPIO05	29	30	Ground			
-G6	6	22	GPIO06	31	32	GPIO12	26	12	G12
-G13	13	23	GPIO13	33	34	Ground			
-G19	19	24	GPIO19	35	36	GPIO16	27	16	G16
-G26	26	25	GPIO26	37	38	GPIO20	28	20	G20
-			Ground	39	40	GPIO21	29	21	G21
 ![](https://github.com/srgawain2264/CENG317-MAIDS_PROJECT/blob/master/SCHEMATICS%20AND%20PCB%20BOARD/raspberry4-GPIO.png)
  
 MAIDS APPENDIX 2: SOFTWARE INSTALLATION GUIDE
