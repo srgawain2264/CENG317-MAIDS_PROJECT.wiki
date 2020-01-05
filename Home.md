@@ -10,19 +10,23 @@ Break-ins occur every 90 seconds in Canada. [1] According to the Canadian Centre
 
 ![](https://github.com/srgawain2264/CENG317-MAIDS_PROJECT/blob/master/images/maids_projectheading.png)
 
-PROJECT SUMMARY
+**# PROJECT SUMMARY**
 
 The aim of the project was to build an affordable, reliable and simple self-monitoring home/business intruder detection system based on the Raspberry Pi 4 platform, motion (Passive Infrared Sensor) and sound sensors, and connected to the internet (IoT) to deliver home/business intrusion alerts via email (with intrusion picture), Android push notifications, phone call and SMS messaging after detecting an authenticated intrusion. The system was completed in the period between September 6, 2019 and October 30, 2019, delivering a human intrusion detection system using sound or infrared detection sensors with intrusion alerts delivered in real-time. 
 
-PROJECT BACKGROUND
+**# PROJECT BACKGROUND**
 
 Break-ins occur every 90 seconds in Canada. [1] In 2015, statistics Canada showed that there were 159,338 burglaries across Canada and all types of properties. That is 444 reported burglaries per 100,000 persons. In other words, 4% of all Canadian households were burglarized; that is to say 1 out of 28 households were burglarized across the country. [2]
+
 Close to home, in the City of Toronto, Statistics Canada reported that in 2018 there were 14,265 Break and entering cases reports; that is 227.36 reported burglaries per 100,000 persons, an increase of 3.81% from 2017. According to the report, 1,723 persons were charged with the offence; 145 youths between the ages of 12 and 17 years of age were charged. [3]
+
 More disturbing, according to the Canadian Centre for Justice Statistics, a typical home/business invasion robbery in Canada is carried out by strangers 68% of the time in which a weapon is present 62% of the time (firearms 33%, Knives or cutting instruments 30% other weapons 42%) during the home/business invasion and victims sustain injuries in 50% of the cases. [4]
+
 Taking into account the abovementioned statistics, it is not surprising that home/business owners are looking for a home intrusion detection system to safeguard their families and property. However, they are finding it more difficult to protect their families, homes and businesses with the skyrocketing pricing of commercial alarm systems. For example, Vivint will charge around $700 just for the basic starter equipment package and a monthly monitoring fee between $30 and $45 dollars per month on a 42 to 60 month contract; that is between $1300 and $2700 per year!
+
 According to research studies, homes with a monitored security system are 2.2 times less likely to be burglarized, and business with a monitored security system are 4.5 times less likely to be burglarized. In addition, 85% of police chiefs recommend the installation of monitored security systems.
 
-PROJECT OBJECTIVES:
+**# PROJECT OBJECTIVES**
 
 MAIDS (Meis Intrusion Detection System) real-world project satisfies the following requirements:
 1.	Provide an affordable (under $250) home or business intrusion detection system (IDS).
@@ -33,7 +37,7 @@ MAIDS (Meis Intrusion Detection System) real-world project satisfies the followi
 6.	Provide database information for authorities use.
 7.	No contract required.
 
-PROJECT DETAILS:
+**# PROJECT DETAILS**
 
 1.	Name of Organization: 	        Humber College – Computer Engineering Technology
 2.	Project Title: 			MAIDS - CENG317 Project
@@ -46,7 +50,7 @@ PROJECT DETAILS:
 9.	Project End Date: 		October 30, 2019
 10.	Actual End Date: 		October 30, 2019
 
-PROJECT KEY ACTIVITIES:
+**# PROJECT KEY ACTIVITIES**
 
 1.	Project proposal.
 2.	Project schedule, Gantt chart.
@@ -65,119 +69,129 @@ PROJECT KEY ACTIVITIES:
 15.	Project demo.
 16.	Individual presentations and the final report due.
 
-PROJECT BLOCK DIAGRAM:
+**# PROJECT BLOCK DIAGRAM**
 
 ![](https://github.com/srgawain2264/CENG317-MAIDS_PROJECT/blob/master/images/maids_blockdiagram2.png)
 
-PROJECT SCHEDULE: GANTT CHART
+**# PROJECT SCHEDULE: GANTT CHART**
 
 ![](https://github.com/srgawain2264/CENG317-MAIDS_PROJECT/blob/master/images/maids_ganttchart.png)
  
-PROJECT MATERIALS LIST:
+**# PROJECT MATERIALS LIST**
 
 ![](https://github.com/srgawain2264/CENG317-MAIDS_PROJECT/blob/master/images/maids_raspi4.png)
 
-Raspberry Pi running Raspbian
- 	Raspberry Pi 4 Model B 2019 Quad Core 64 Bit WiFi Bluetooth (4GB)
-	1.5GHz quad-core 64-bit ARM Cortex-A72 CPU 
-	4GB of LPDDR4 SDRAM
-	Full-throughput Gigabit Ethernet
-	Dual-band 802.11ac wireless networking
-	Bluetooth 5.0
-	Two USB 3.0 and two USB 2.0 ports
-	Dual monitor support, at resolutions up to 4KVideoCore VI graphics supporting OpenGL ES 3.x4Kp60 hardware decode of HEVC video
+**## Raspberry Pi running Raspbian**
+
+* Raspberry Pi 4 Model B 2019 Quad Core 64 Bit WiFi Bluetooth (4GB)
+* 1.5GHz quad-core 64-bit ARM Cortex-A72 CPU 
+* 4GB of LPDDR4 SDRAM
+* Full-throughput Gigabit Ethernet
+* Dual-band 802.11ac wireless networking
+* Bluetooth 5.0
+* Two USB 3.0 and two USB 2.0 ports
+* Dual monitor support, @ RES. up to 4K, VideoCore VI graphics supporting OpenGL ES 3.x4Kp60 hardware decode HEVC 
 
 ![](https://github.com/srgawain2264/CENG317-MAIDS_PROJECT/blob/master/images/maids_soundsensor.png)
 
-Sound Sensor
- 	DAOKI 5PCS High Sensitivity Sound Microphone Sensor Detection Module For Arduino AVR PIC 
-	Sensitivity adjustable
-	 Working voltage: DC 4-6V
-	Digital switch output (1 s and 0 s + v)
-	Fixed bolt hole, convenient installation
-	Size:34mm*16mm*15mm(length*width*height)
+**## Sound Sensor**
+
+* DAOKI 5PCS High Sensitivity Sound Microphone Sensor Detection Module For Arduino AVR PIC 
+* Sensitivity adjustable
+* Working voltage: DC 4-6V
+* Digital switch output (1 s and 0 s + v)
+* Fixed bolt hole, convenient installation
+* Size:34mm*16mm*15mm(length*width*height)
 
 ![](https://github.com/srgawain2264/CENG317-MAIDS_PROJECT/blob/master/images/maids_buzzer.png)
 
-Passive Piezo Buzzer
- 	GAOHOU 5V Passive Buzzer Piezo Speaker Play Song Melody Module for Arduino STM32
-	Operating voltage: 3.3 - 5.2VDC
-	Operating Current: 25mA (max)
+**## Passive Piezo Buzzer**
+
+* GAOHOU 5V Passive Buzzer Piezo Speaker Play Song Melody Module for Arduino STM32
+* Operating voltage: 3.3 - 5.2VDC
+* Operating Current: 25mA (max)
 
 ![](https://github.com/srgawain2264/CENG317-MAIDS_PROJECT/blob/master/images/maids_motionsensor.png)
 
-PIR (Passive Infrared Sensor) 
+**## PIR (Passive Infrared Sensor) **
 
- 	Aukru 3X HC-SR501 Human Sensor Module Pyroelectric Infrared PIR  Sensor Detector 
-	Product Type: HC--SR501 Body Sensor Module
-	Operating voltage range: DC 4.5-20V
-	Quiescent Current: <50uA 
-	Trigger: L (Default repeated trigger)
-	Delay time: 5-200S (adjustable) 
-	Block time: 2.5S (default) 
-	Board PCB Size:3.7x2.5x2cm (1.46x0.98x0.79inch)
-	Angle Sensor: <100  cone angle
-	Lens size sensor: Diameter: 23mm (Default)
+* Aukru 3X HC-SR501 Human Sensor Module Pyroelectric Infrared PIR  Sensor Detector 
+* Product Type: HC--SR501 Body Sensor Module
+* Operating voltage range: DC 4.5-20V
+* Quiescent Current: <50uA 
+* Trigger: L (Default repeated trigger)
+* Delay time: 5-200S (adjustable) 
+* Block time: 2.5S (default) 
+* Board PCB Size:3.7x2.5x2cm (1.46x0.98x0.79inch)
+* Angle Sensor: <100  cone angle
+* Lens size sensor: Diameter: 23mm (Default)
 
 ![](https://github.com/srgawain2264/CENG317-MAIDS_PROJECT/blob/master/images/maids_jumpwires.png)
 
-Jumper Wires
- 	Quimat 65pcs Assorted Length Multicolored Solderless Flexible Breadboard Jumper Cable Wires Male to Male for Arduino, Raspberry Pi Model A/Model B 1 1+ 2 3/Computer Module/Zero QY20
+**## Jumper Wires**
+
+* Quimat 65pcs Assorted Length Multicolored Solderless Flexible Breadboard Jumper Cable Wires Male to Male for Arduino, Raspberry Pi Model A/Model B 1 1+ 2 3/Computer Module/Zero QY20
 
 ![](https://github.com/srgawain2264/CENG317-MAIDS_PROJECT/blob/master/images/maids_pcbboard.png)
 
-Copper Covered PCB Printed Circuit Board 
-	Aexit 5 Pcs Copper Cover Single Side PCB Printed Circuit Board 10cm x 7cm
-	Thickness (Approx.) : 1.5mm / 0.06";Material : FR-4, Copper Foil
-	Product Name : PCB Board
-	Size(Approx) : 10 x 7cm/ 3.9" x 2.76"(L*W)
-	Color : Copper Tone
-	Net Weight : 80g
+**## Copper Covered PCB Printed Circuit Board **
 
-Enable/Reset Alarm System Push Button
+* Aexit 5 Pcs Copper Cover Single Side PCB Printed Circuit Board 10cm x 7cm
+* Thickness (Approx.) : 1.5mm / 0.06";Material : FR-4, Copper Foil
+* Product Name : PCB Board
+* Size(Approx) : 10 x 7cm/ 3.9" x 2.76"(L*W)
+* Color : Copper Tone
+* Net Weight : 80g
 
- 	SunFounder Button Module for Arduino and Raspberry Pi
-	Module Size: 12x12x5 mm size
-	Working voltage: DC 5V
-	Output digital signals;
-	PCB size: 2.0 x 2.0 cm
-	With power light and indicator of digital signal output
+**## Enable/Reset Alarm System Push Button**
+
+* SunFounder Button Module for Arduino and Raspberry Pi
+* Module Size: 12x12x5 mm size
+* Working voltage: DC 5V
+* Output digital signals;
+* PCB size: 2.0 x 2.0 cm
+* With power light and indicator of digital signal output
 
 ![](https://github.com/srgawain2264/CENG317-MAIDS_PROJECT/blob/master/images/maids_ledmodule.png)
 
-SunFounder Dual Color LED Sensor Module for Arduino and Raspberry Pi
- 		Dual-color LED  capable of emitting light of two different colors (red and green).
-	The LED is a common cathode one.
-	PCB size: 2.0 x 2.0 cm
-	3-Pin anti-reverse cable included
-	Working voltage: 3-5V DC
+**## SunFounder Dual Color LED Sensor Module for Arduino and Raspberry Pi**
+
+* Dual-color LED  capable of emitting light of two different colors (red and green).
+* The LED is a common cathode one.
+* PCB size: 2.0 x 2.0 cm
+* 3-Pin anti-reverse cable included
+* Working voltage: 3-5V DC
 
 ![](https://github.com/srgawain2264/CENG317-MAIDS_PROJECT/blob/master/images/maids_acrylicsheets.png)
 
-Falken Design Acrylic Sheet 
- 		WT2447-1-8/1212 Acrylic White Sheet, Translucent 55%, 12" X 12", 1/8" Thick
-	Fabrication- ( easy to cut, drill, route and bend)
-	Glossy and shiny surface
-	Weatherproof and UV stable (for inside or outside projects)
+**## Falken Design Acrylic Sheet **
+
+* MT2447-1-8/1212 Acrylic White Sheet, Translucent 55%, 12" X 12", 1/8" Thick
+* Fabrication- ( easy to cut, drill, route and bend)
+* Glossy and shiny surface
+* Weatherproof and UV stable (for inside or outside projects)
 
 ![](https://github.com/srgawain2264/CENG317-MAIDS_PROJECT/blob/master/images/maids_sdhc32gbcard.png)
 
-Sandisk Extreme Pro 
- 		32GB SDHC UHS-I Card (SDSDXXG-032G-GN4IN) [Newest Version]
+**## Sandisk Extreme Pro **
 
-Miscellaneous Items:		Solder Iron 40 Watt
-	NR 211MP .035 inch. Flux-Cored Wire (10 lbs.)
-	Prototyping Board
-	Laser Printer
-	Fritzing Software
-	220 Ohm Resistor for LED
-	4 Amp Power Adapter 
-	Morris 70165 SPST Miniature Push Button
-	M3 Nylon Hex Standoff Plastic Thread
-	Mini Drill Black Portable Handheld Drill
-	Conn Hdr 40pos 0.1 Tin Pcb 3.28000 3.28
-	Conn Hdr 2pos 0.1 Gold Pcb 0.45200 4.52
-	Conn Hdr 3pos 0.1 Gold Pcb 0.53000 1.59	
+* 32GB SDHC UHS-I Card (SDSDXXG-032G-GN4IN) [Newest Version]
+
+**## Miscellaneous Items:**	
+
+* Solder Iron 40 Watt
+* NR 211MP .035 inch. Flux-Cored Wire (10 lbs.)
+* Prototyping Board
+* Laser Printer
+* Fritzing Software
+* 220 Ohm Resistor for LED
+* 4 Amp Power Adapter 
+* Morris 70165 SPST Miniature Push Button
+* M3 Nylon Hex Standoff Plastic Thread
+* Mini Drill Black Portable Handheld Drill
+* Conn Hdr 40pos 0.1 Tin Pcb 3.28000 3.28
+* Conn Hdr 2pos 0.1 Gold Pcb 0.45200 4.52
+* Conn Hdr 3pos 0.1 Gold Pcb 0.53000 1.59	
 
 PROJECT BUDGET:
 
@@ -190,15 +204,15 @@ CPU BOARD
 The Raspberry Pi is an affordable ($65 CAD) ARM based credit card sized (3.4 x 2.2 x 0.4 inches weighing 46 grams (1.62 ounces)) SBC (Single Board Computer) created by Raspberry Pi Foundation. Raspberry Pi runs Debian based GNU/Linux operating system Raspbian and ports of many other OSes exist for this SBC.
 The Raspberry Pi 4 Model B 2019 was chosen because of the following characteristics:
 
-	Low cost, low power consumption, fast &  powerful (Broadcom BCM2711B0 1.5GHz quad-core 64-bit ARM Cortex-A72 CPU) 
-	Small form factor and weight to fit any space and transport.
-	Two USB 3.0 and two USB 2.0 ports for additional component expandability
-	 PoE capable for remote ON/OFF control 
-	Ports:  Camera Serial Interface (CSI), Display Serial Interface (DSI) 
-	40-pin GPIO header providing two rows of I/O pins which directly access the board for connecting external devices (switches, sensors, LEDs, etc.)
-	Wireless networking: Dual-band 802.11ac Wi-Fi to connect anywhere
-	 Ethernet capable: communication with Twilio for Phone and SMS alerts
-	 Bluetooth capable: integration of speakers for instruction/warning audible
+* Low cost, low power consumption, fast &  powerful (Broadcom BCM2711B0 1.5GHz quad-core 64-bit ARM Cortex-A72 CPU) 
+* Small form factor and weight to fit any space and transport.
+* Two USB 3.0 and two USB 2.0 ports for additional component expandability
+*  PoE capable for remote ON/OFF control 
+* Ports:  Camera Serial Interface (CSI), Display Serial Interface (DSI) 
+* 40-pin GPIO header providing two rows of I/O pins to directly access board for connecting external devices (switches, sensors, LEDs, etc.)
+* Wireless networking: Dual-band 802.11ac Wi-Fi to connect anywhere
+* Ethernet capable: communication with Twilio for Phone and SMS alerts
+* Bluetooth capable: integration of speakers for instruction/warning audible
 
 PIR SENSOR
 
@@ -206,26 +220,26 @@ PIR devices is used to detect a person moving in/out of the detection zone with 
 
 The PIR was chosen because of the following characteristics:
 
-•	Small rectangular board, inexpensive, low-power and easy to use
-•	Digital output pulse high (5V) when triggered (motion detected) and digital low when idle (no motion detected)
-•	Sensitivity range between 7-20 feet (3-6 meters)
-•	Detection angle approximately 120°
-•	Operating power 5V-12V DC input voltages
+* Small rectangular board, inexpensive, low-power and easy to use
+* Digital output pulse high (5V) when triggered (motion detected) and digital low when idle (no motion detected)
+* Sensitivity range between 7-20 feet (3-6 meters)
+* Detection angle approximately 120°
+* Operating power 5V-12V DC input voltages
 
 SOUND SENSOR
 
-Security events are initiated due to some sort of sound which includes gunshots, aggressive behavior, breaking the glass. The sound sensor uses a microphone which detects a sound. In essence, the sound sensor module is used to detect the intensity of sound employing a microphone to provide input to a buffer, a peak detector and an amplifier. The sound sensor is akin to the human ear; working on the same principles: a diaphragm (microphone) that captures the sound vibrations and changes them into signals (voltages). The microphone is essentially a magnet around which a metal wire is wound. When a sound signal hits the microphone the magnet within the senor vibrates and a voltage is produced in the coils. Then, rocesses an output voltage signal to a microcontroller. The sensor is capable of determining noise levels within DB’s or decibels at 3 kHz 6 kHz frequencies. Physically, the sound sensor includes three pins: Ground (GND), VCC (5V or 3.3V DC) and a digital signal output (DO). 
+Security events are initiated due to some sort of sound which includes gunshots, aggressive behavior, breaking the glass. The sound sensor uses a microphone which detects a sound. In essence, the sound sensor module is used to detect the intensity of sound employing a microphone to provide input to a buffer, a peak detector and an amplifier. The sound sensor is akin to the human ear; working on the same principles: a diaphragm (microphone) that captures the sound vibrations and changes them into signals (voltages). The microphone is essentially a magnet around which a metal wire is wound. When a sound signal hits the microphone the magnet within the senor vibrates and a voltage is produced in the coils. Then, processes an output voltage signal to a microcontroller. The sensor is capable of determining noise levels within DB’s or decibels at 3 kHz 6 kHz frequencies. Physically, the sound sensor includes three pins: Ground (GND), VCC (5V or 3.3V DC) and a digital signal output (DO). 
 
 The sound sensor was chosen because of the following characteristics:
 
-1.	An operating range between 3.3 V DC to 5.0 V DC
-1.	An operating current between 4-5 mA
-2.	A voltage gain of about 26 dB
-3.	Impedance of 2.2k Ohms
-4.	Frequency range between 16 to 20 kHz
-5.	And a noise to signal ratio of 54 dB.
-6.	Output model: digital switch outputs (0 and 1, high or low level)
-7.	PCB size: 3.4cm * 1.6cm
+* An operating range between 3.3 V DC to 5.0 V DC
+* An operating current between 4-5 mA
+* A voltage gain of about 26 dB
+* Impedance of 2.2k Ohms
+* Frequency range between 16 to 20 kHz
+* And a noise to signal ratio of 54 dB.
+* Output model: digital switch outputs (0 and 1, high or low level)
+* PCB size: 3.4cm * 1.6cm
 
 PROJECT CIRCUIT GPIO.BOARD PIN CONNECTIONS:
 
