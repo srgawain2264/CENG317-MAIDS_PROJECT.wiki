@@ -256,7 +256,6 @@ The sound sensor was chosen because of the following characteristics:
 # **PROJECT PCB BOARD**
 
 ![](https://github.com/srgawain2264/CENG317-MAIDS_PROJECT/blob/master/images/maids_pcbboard2.png)
- 
 # **PROJECT SOFTWARE TECHNIQUES AND TOOLS**
 
 ## **Debugging Tools**
