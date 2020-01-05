@@ -66,13 +66,17 @@ PROJECT KEY ACTIVITIES:
 16.	Individual presentations and the final report due.
 
 PROJECT BLOCK DIAGRAM:
+
 ![](https://github.com/srgawain2264/CENG317-MAIDS_PROJECT/blob/master/images/maids_blockdiagram2.png)
 
 PROJECT SCHEDULE: GANTT CHART
+
 ![](https://github.com/srgawain2264/CENG317-MAIDS_PROJECT/blob/master/images/maids_ganttchart.png)
  
 PROJECT MATERIALS LIST:
+
 ![](https://github.com/srgawain2264/CENG317-MAIDS_PROJECT/blob/master/images/maids_raspi4.png)
+
 Raspberry Pi running Raspbian
  	Raspberry Pi 4 Model B 2019 Quad Core 64 Bit WiFi Bluetooth (4GB)
 	1.5GHz quad-core 64-bit ARM Cortex-A72 CPU 
