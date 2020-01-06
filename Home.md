@@ -303,12 +303,7 @@ The enclosure was designed using CorelDraw 2018 for precise laser cutting. Corel
 
 The enclosure for the MAIDS project used 3 mm thick white acrylic sheet as its base material. The design incorporated a small footprint, hollow-shell, 10 layer-stacked model designed for easy assembly and in order to reduce desktop footprint, provide boards protection as well as weight reduction. The case includes 4 aluminum heat sinks (CPU, memory, Ethernet and USB), a 30 mm x 30 mm fan for heat dissipation (connected to 5V and GND GPIO pins on board) and a cover. The physical characteristics of the enclosure are as follows: 85 mm (length) x 56 mm (width). The enclosure also accommodates holes for the C-Type power connector, 2 micro HDMI connectors, and an audio port, as well as holes for USB 3.0, USB 2.0 and Ethernet connectors. In addition, the enclosure incorporates holes for a display and a camera connector. Moreover, the enclosure integrates case icons clearly identifying available connectors (HDMI, USB, SD, Power Supply, etc,) ports. MAIDS project logo laser etched on each outward-facing surface of enclosure.
 
- 
-Figure 5: MAIDS project final enclosure design.
- 	 	 
- 	 	 
-Figure 6: MAIDS Project final enclosure and internal component arrangement.
-
+![](https://github.com/srgawain2264/CENG317-MAIDS_PROJECT/blob/master/images/maids_finalemclosuredesign.png)
 
 # **PROJECT SOFTWARE TECHNIQUES AND TOOLS**
 
