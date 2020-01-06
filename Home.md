@@ -283,6 +283,35 @@ The sound sensor was chosen because of the following characteristics:
 # **PROJECT PCB BOARD**
 
 ![](https://github.com/srgawain2264/CENG317-MAIDS_PROJECT/blob/master/images/maids_pcbboard2.png)
+
+# **PCB DESIGN AND TESTING PROCEDURES**
+
+The PCB board was designed using Fritzing software. Fritzing's PCB View lets you design and export layout files for single and double-sided, DIY Printed Circuit Boards which can be exported as Gerber files and then sent the Humber College Prototyping Lab resulting in a professional quality PCB manufacturing board. The MAIDS project was based on a two-layer design. The design separated the inputs and outputs layer from the ground layer with the I/O layer located at on the top surface of the PCB board while the ground layer was placed on the bottom layer.
+The testing phase of the PCB board included the following: 
+* Applying the CRC rules in Fritzing to identify possible trace overlaps that might lead to short circuits which were corrected as before passing on to the manufacturing process.
+* Once manufactured, the board was meticulously inspected visually for board discolorations, broken traces, correct connections and cracks on the board itself. By examining the board and the surface-mounted components, one can identify obviously damaged or disconnected parts before beginning testing. In addition, the boards was inspected for obvious signs of oxidation and corrosion such as rust. Wires were also inspected to make sure all of the components were connected. PCB boards was found to be physically sound and correctly connected from node to node.
+* A magnifying glass was used to identify tin whiskers between pads and solder joints along with tin bridges. None was found.
+* No cracks or blobs of solder were found.
+* Opens tests were performed with a multimeter to make sure currents flowed between nodes by means of a LED-Resistor component placed between connecting points (nodes) to check for electrical conductivity. All traces and vias were found to carry currents properly.
+* Shorts-test were performed using a multimeter were the resistance between neighboring traces and pads were measured on a PCB resulting in high resistance. No shorts.
+
+ 
+ 	 
+Figure 4: Final PCB board and connections.
+
+# **ENCLOSURE DESIGN AND DESCRIPTION**
+
+The enclosure was designed using CorelDraw 2018 for precise laser cutting. CorelDraw 2018 can export either .svg or .pdf files which are the preferred files for laser cutting. The document size should be a maximum of 12″ high by 24″ wide, always oriented in landscape ensuring that any artwork is constrained within the 12″x 24″ document size. The laser cutter uses vector lines to cut with the Stroke Width set to Hairline (0.000 mm wide). Outside laser cuts are colored green while inside cuts are colored red. Etching of words or logos requires any other color and lines thicker than 0.000 mm (hairline) which will result in the burning a light layer off of the top of the material. 
+
+The enclosure for the MAIDS project used 3 mm thick white acrylic sheet as its base material. The design incorporated a small footprint, hollow-shell, 10 layer-stacked model designed for easy assembly and in order to reduce desktop footprint, provide boards protection as well as weight reduction. The case includes 4 aluminum heat sinks (CPU, memory, Ethernet and USB), a 30 mm x 30 mm fan for heat dissipation (connected to 5V and GND GPIO pins on board) and a cover. The physical characteristics of the enclosure are as follows: 85 mm (length) x 56 mm (width). The enclosure also accommodates holes for the C-Type power connector, 2 micro HDMI connectors, and an audio port, as well as holes for USB 3.0, USB 2.0 and Ethernet connectors. In addition, the enclosure incorporates holes for a display and a camera connector. Moreover, the enclosure integrates case icons clearly identifying available connectors (HDMI, USB, SD, Power Supply, etc,) ports. MAIDS project logo laser etched on each outward-facing surface of enclosure.
+
+ 
+Figure 5: MAIDS project final enclosure design.
+ 	 	 
+ 	 	 
+Figure 6: MAIDS Project final enclosure and internal component arrangement.
+
+
 # **PROJECT SOFTWARE TECHNIQUES AND TOOLS**
 
 ## **Debugging Tools**
