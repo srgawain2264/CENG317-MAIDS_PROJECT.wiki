@@ -223,8 +223,7 @@ In collaboration, MAIDS hardware and software work as follows:
 
 # **PROJECT BUDGET**
 
-![](https://github.com/srgawain2264/CENG317-MAIDS_PROJECT/blob/master/images/maids_budget1.png)
-![](https://github.com/srgawain2264/CENG317-MAIDS_PROJECT/blob/master/images/maids_budget2.png)
+![](https://github.com/srgawain2264/CENG317-MAIDS_PROJECT/blob/master/images/maids_budget1a.png)
 
 # **CPU BOARD/SENSORS SELECTION CRITERIA AND FUNCTIONS**
 
