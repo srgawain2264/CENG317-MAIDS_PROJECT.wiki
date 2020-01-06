@@ -295,10 +295,8 @@ The testing phase of the PCB board included the following:
 * Opens tests were performed with a multimeter to make sure currents flowed between nodes by means of a LED-Resistor component placed between connecting points (nodes) to check for electrical conductivity. All traces and vias were found to carry currents properly.
 * Shorts-test were performed using a multimeter were the resistance between neighboring traces and pads were measured on a PCB resulting in high resistance. No shorts.
 
- 
+ ![](https://github.com/srgawain2264/CENG317-MAIDS_PROJECT/blob/master/images/maids_finalpcbboard.png)
  	 
-Figure 4: Final PCB board and connections.
-
 # **ENCLOSURE DESIGN AND DESCRIPTION**
 
 The enclosure was designed using CorelDraw 2018 for precise laser cutting. CorelDraw 2018 can export either .svg or .pdf files which are the preferred files for laser cutting. The document size should be a maximum of 12″ high by 24″ wide, always oriented in landscape ensuring that any artwork is constrained within the 12″x 24″ document size. The laser cutter uses vector lines to cut with the Stroke Width set to Hairline (0.000 mm wide). Outside laser cuts are colored green while inside cuts are colored red. Etching of words or logos requires any other color and lines thicker than 0.000 mm (hairline) which will result in the burning a light layer off of the top of the material. 
